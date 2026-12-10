@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+out/
+ac_data/
+__pycache__/
+# Published in the Hugging Face dataset, not in git
+llm_logs/
+plain/f9_prompts.jsonl
+plain/f10_prompts.jsonl
+plain/f13_prompts.jsonl
+plain/f15_prompts.jsonl
+plain/fallback.jsonl
+plain/prompts_train.jsonl
+# Held-out test questions (investigation C probes, hashed D turns): local only, never in git
+plain/heldout_probes.json
+plain/heldout_private.hashes.json
+plain/heldout_probe_keys.json
+plain/heldout_key_variants.json

@@ -1,0 +1,61 @@
+# Gemma 4 E2B: SFT on phone-agent conversations (tool-call rows). See README.md in this folder.
+# Launch (inside a Halo image, from the Halo checkout):
+#   halo launch sft competition/phone_agent/train/sft-gemma4-e2b.yaml -n 1
+# One GPU. The values below are the ones every submitted run (v2 to v7) trained with.
+
+# --- Model ---
+# google/gemma-4-E2B-it-qat-q4_0-unquantized (Google's quantization-aware weights at full precision) without its
+# audio tower. Halo 1.3.0 cannot load the hub model as it is: the audio tower of the small Gemma 4 models has no
+# SDPA attention, SDPA is the only backend Halo runs Gemma 4 on, and `text_only_model: true` is refused for
+# gemma4. train/strip_audio.py writes the copy (every other weight unchanged) to OUT/models/<name>-noaudio:
+#   python train/strip_audio.py google/gemma-4-E2B-it-qat-q4_0-unquantized /mnt/halo/models
+# (or `modal run train/modal_app.py::strip_audio --model google/gemma-4-E2B-it-qat-q4_0-unquantized`).
+# run_sft.sh makes it by itself when given the hub id, and replaces this path with its own.
+model_name_or_path: /mnt/halo/models/gemma-4-E2B-it-qat-q4_0-unquantized-noaudio
+
+# --- Dataset ---
+# One row per conversation: `prompt` = system, user, then assistant tool calls and tool results in OpenAI
+# shape, ending with the assistant's report; `tools` = the tool list as JSON text.
+dataset:
+- /mnt/halo/data/phone-mix/train.jsonl
+conversation_field: prompt
+tools_field: tools
+train_on_completions_only: true        # the loss covers the assistant's calls and reports only
+assistant_message_template: "<|turn>model\n"
+pad_token: <pad>
+
+# --- Attention & length ---
+attn_implementation: sdpa              # Gemma 4: the only backend Halo runs (wide global heads)
+packing: true
+max_length: 16384                      # 98-99% of the conversations fit (tools/token_lengths.py); longer rows are dropped
+
+# --- Training ---
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+gradient_checkpointing: true
+num_train_epochs: 1.0
+seed: 0
+
+# --- Optimizer & LR schedule ---
+learning_rate: 5.0e-06                 # full fine-tune; with use_peft: true use 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 100
+
+# --- PEFT ---
+use_peft: false
+
+# --- Checkpointing & evaluation ---
+# No evaluation pass inside training: on an 80 GB card the pass ran out of memory on top of the training
+# state at 16,384 tokens (first run, step 400, before anything was saved). The phone eval is the measure.
+save_steps: 600
+eval_strategy: "no"
+save_total_limit: 2
+save_only_model: true
+output_dir: /mnt/halo/checkpoints/gemma4-e2b-phone
+
+# --- Logging ---
+logging_steps: 5
+logging_first_step: true
+report_to: none
+remove_unused_columns: false
+dataloader_num_workers: 2

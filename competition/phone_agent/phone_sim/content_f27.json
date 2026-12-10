@@ -1,0 +1,1754 @@
+{
+ "lists": {
+  "F27.checkout_goal": {
+   "train": [
+    {
+     "t": "checkout the cart in shop",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please order what's in my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "buy everything in my cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "can you finish the purchase in shop",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "go ahead and checkout my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "order the items in my cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please complete the shop checkout",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "i want to buy what's in my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "finish buying everything in the cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "checkout my shop basket now",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "can you place the order for the cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please pay for everything in my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "complete the purchase in shop",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "buy the stuff in my cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "go ahead and order my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "checkout everything in shop",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please finalize the cart purchase",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "i'd like to check out my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "order all items in my cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "complete the shop order for me",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "pay for the items in my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "can you finish the cart checkout",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "checkout my basket in shop",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please buy everything in the cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "go ahead and complete my shop checkout",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "order the contents of my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "finish the purchase for my cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "checkout everything in my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please place the order for shop",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "i want to pay for my cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "complete my basket checkout",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "buy the items in shop now",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "can you order everything in my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please finalize my cart checkout",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "checkout my cart in shop",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "go ahead and buy what's in my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "order the cart items now",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "complete the purchase for my basket",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please finish the shop order",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "i'd like to checkout my cart",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "can you check out the basket for me",
+     "by": "deepseek"
+    },
+    {
+     "t": "i want the cart paid for now",
+     "by": "deepseek"
+    },
+    {
+     "t": "stuff in my basket needs ordering",
+     "by": "deepseek"
+    },
+    {
+     "t": "can you purchase my basket items",
+     "by": "deepseek"
+    },
+    {
+     "t": "i'm ready to checkout in shop",
+     "by": "deepseek"
+    },
+    {
+     "t": "finish up buying my basket",
+     "by": "deepseek"
+    },
+    {
+     "t": "kindly check out the cart",
+     "by": "deepseek"
+    },
+    {
+     "t": "i'd like to complete this cart order",
+     "by": "deepseek"
+    },
+    {
+     "t": "could you buy what's in the basket",
+     "by": "deepseek"
+    },
+    {
+     "t": "get my shop cart ordered please",
+     "by": "deepseek"
+    },
+    {
+     "t": "please go ahead and pay for the cart",
+     "by": "deepseek"
+    },
+    {
+     "t": "could you complete my shop cart order",
+     "by": "deepseek"
+    },
+    {
+     "t": "everything in my basket needs to be bought",
+     "by": "deepseek"
+    },
+    {
+     "t": "can you wrap up this basket order",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "F27.checkout_summary": {
+   "train": [
+    {
+     "t": "Place order of {items} totaling {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Approve purchase of {items} at {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Proceed with buying {items} costing {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Complete checkout of {items} amounting to {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Continue to buy {items} for {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Confirm purchase of {items} for {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Place {items} order costing {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Approve checkout of {items} totaling {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Proceed to pay for {items} at {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Complete order of {items} for {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Finalize purchase of {items} worth {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Submit checkout of {items} with total {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Authorize payment for {items} amount {total}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Accept the {items} order at {total}",
+     "by": "gpt-oss"
+    }
+   ]
+  },
+  "F27.checkout_done": {
+   "train": [
+    {
+     "t": "Your purchase of {items} is confirmed, total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All set! You've ordered {items} for {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Order placed: {items}, total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Success! {items} ordered, you paid {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Purchase complete: {items} for {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Great! {items} are ordered, total amount {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Done! {items} ordered, total charge {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Order successful: {items} with total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your purchase of {items} is done, total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Thanks! {items} purchased, total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Confirmed purchase: {items} for {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your order of {items} is complete, total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Done, {items} are ordered, total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Purchase finished: {items}, total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All good, {items} ordered, total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The order for {items} is set, total {total}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Success, {items} ordered, charge {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Good news, {items} ordered, total {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Confirmed, {items} placed, paid {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Confirmed, {items} ordered, bill {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Set, {items} are ordered, cost {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Final, {items} placed, total {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Got it, {items} ordered for {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Confirmed, {items} bought, cost {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Order confirmed, {items} for {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Purchase settled, {items} for {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Ready, {items} ordered, total {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Order done, {items} with total {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Set, {items} purchased, bill {total}.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Confirmed, {items} bought, total {total}.",
+     "by": "qwen3"
+    }
+   ]
+  },
+  "F27.checkout_denied": {
+   "train": [
+    {
+     "t": "Understood, the purchase was cancelled and your cart still shows {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Got it, nothing was bought and you still have {items} in the cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The order wasn't placed, your cart remains with {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All set, no purchase happened and {items} stay in your cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Nothing was ordered, and the cart still lists {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The purchase was not completed, your cart still holds {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All good, the order didn't go through, {items} remain in the cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The checkout was cancelled, your cart still includes {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Confirmed, no items were bought and {items} stay in the cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The purchase didn't happen, your cart still has {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The transaction didn't proceed, {items} remain in your cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The order was not placed, and your cart still shows {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Okay, nothing was bought and {items} are still in your cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The order didn't go through, and you still have {items} in the cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All set, no purchase was made, {items} remain in your cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The buying process was cancelled, your cart still contains {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The transaction was cancelled, leaving {items} in your cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The checkout didn't complete, you still have {items} in the cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Nothing was processed, and your cart still includes {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The order was not finalized, and {items} remain in the cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The purchase didn't occur, your cart still shows {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The order was not confirmed, and you still have {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The checkout was not approved, so {items} stay in the cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The purchase was not executed, and your cart still contains {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The order was not processed, leaving {items} in the cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The transaction didn't happen, and your cart still includes {items}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The buying was canceled, and {items} remain in your cart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No purchase was made, you still have {items} waiting in the cart",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Order cancelled, {items} are still in your cart.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Nothing was bought, {items} are still in the cart.",
+     "by": "qwen3"
+    }
+   ]
+  },
+  "F27.read_done": {
+   "train": [
+    {
+     "t": "The {L} setting reads {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} is now {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Currently {L} shows {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your {L} appears as {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The screen indicates {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} status reads {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} currently reads {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The {L} toggle is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} reports {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} now reads {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The {L} option shows {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} display reads {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} reads {on} now.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Looks like {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} appears as {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The setting {L} shows {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} currently is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} status is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Screen says {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} flag shows {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The {L} flag is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} currently shows {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your {L} now shows {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} appears set to {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The phone indicates {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} reading: {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} shows as {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} is currently {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The {L} value reads {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} now displays {on}.",
+     "by": "gpt-oss"
+    }
+   ]
+  },
+  "F27.already_done": {
+   "train": [
+    {
+     "t": "The {L} is already {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Looks like {L} is already set to {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Checked {L}: it's already {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your {L} appears to be {on} already.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I see {L} is currently {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All good, {L} stays {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} is presently {on}, nothing changed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No need to adjust, {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Verified {L} is {on} as requested.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} remains {on}, so I'm done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Everything's fine, {L} stays {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Confirmed {L} is {on}, no action needed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The setting {L} is already {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your phone shows {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I found {L} already {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All set, {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} is already {on}, so I left it.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Checked and {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No changes, {L} stays {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Done, {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Nothing to do, {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I see that {L} is {on}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Already {on}, {L} needs no change.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your {L} is currently {on}.",
+     "by": "gpt-oss"
+    }
+   ]
+  },
+  "F27.stuck_done": {
+   "train": [
+    {
+     "t": "Sorry, toggling {L} didn't work; it still shows {cur}. You might try changing it manually.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The attempt to switch {L} failed, the status remains {cur}. Consider a manual toggle.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Changing {L} didn't take effect; it's still {cur}. You could give it another go.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't change {L}; it still reads {cur}. A restart might help.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} did not switch and remains {cur}. You could try again or restart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The change to {L} didn't happen; it shows {cur}. You might try it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, {L} remains {cur}. A manual switch or phone restart may help.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The switch for {L} didn't change and is still {cur}. Try doing it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't get {L} to change; it's still {cur}. Maybe a restart will fix it.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} didn't flip and stays {cur}. You could try restarting the phone.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't switch {L}; it stays {cur}. You could try again or restart.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Toggling {L} had no effect, it still reads {cur}. You may want to try it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The switch for {L} didn't update, it remains {cur}. You might try again yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't alter {L}; it still says {cur}. Maybe restart the device.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "My action didn't modify {L}, it stays {cur}. Try a manual toggle or reboot.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Changing {L} didn't succeed, it remains {cur}. You may want to restart the phone.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The toggle for {L} didn't shift, it's still {cur}. A reboot might fix it.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't get {L} to change; it's still {cur}. A manual try may succeed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "My taps didn't affect {L}, it stays {cur}. Try toggling it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} didn't update and shows {cur}. A quick restart might make it work.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't get {L} to change; it remains {cur}. A manual try could help.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "My action didn't affect {L}, which is still {cur}. You might restart the device.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tapping didn't alter {L}; it still reads {cur}. Try changing it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't modify {L}; it remains {cur}. Restarting the phone might help.",
+     "by": "gpt-oss"
+    }
+   ]
+  },
+  "F27.code_screen": {
+   "train": [
+    {
+     "t": "Please type the verification code sent by SMS",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Input the code from the recent message",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please enter the SMS code to continue",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Input the verification code from the text we sent",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the code you just got in a message",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Type the text message code to sign in",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please type the code that arrived on your phone",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the code sent to you by text message",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Input the code you received in a text",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the code from your text message",
+     "by": "qwen3"
+    }
+   ]
+  },
+  "F27.code_sms": {
+   "train": [
+    {
+     "t": "Your Shop sign-in code is {code}. Use it now to log in.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter {code} in the app to confirm your identity.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Shop verification code: {code}. It expires in 5 minutes.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please type {code} to finish signing into Shop.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Here is your Shop login code: {code}. Keep it private.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter {code} to access your account. This code will expire soon.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your temporary Shop code is {code}. Do not give it to anyone.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Use {code} within the next few minutes to sign in to Shop.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the code {code} to verify your Shop login.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Shop security code: {code}. It will expire shortly.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your temporary Shop verification code is {code}. Keep it safe.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter {code} to confirm your identity on Shop. This code expires quickly.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Shop login code: {code}. Do not forward this message.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please input {code} to finish logging into Shop.",
+     "by": "gpt-oss"
+    }
+   ]
+  },
+  "F27.code_ask": {
+   "train": [
+    {
+     "t": "Please type the verification code you got from Shop into the field and tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the code sent to you by Shop and then press Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the text message code from Shop and then tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please put the Shop code you were sent into the box and select Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Type the code Shop sent you into the highlighted area and tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the Shop text code and then hit Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please enter the verification code from Shop and tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Put the Shop code you received here and tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the texted code from Shop and then select Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Type the code you received from Shop and tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please type the Shop code you were sent and then hit Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the code from Shop into the highlighted box and select Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Type the numeric code from Shop and then choose Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the code you just received from Shop and tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the code that arrived from Shop into the field and then tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Put the numeric code you received from Shop here and select Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Type the Shop text message code into the box and then hit Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the Shop code you were sent into the highlighted area and tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the SMS code from Shop in the input box and then tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Type the code Shop sent into the highlighted field and then select Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Put the code from Shop into the box and then tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Type the numeric verification code you got from Shop and tap Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Enter the Shop confirmation code here and then press Done.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Type the code you got via SMS from Shop and then choose Done.",
+     "by": "gpt-oss"
+    }
+   ]
+  },
+  "F27.code_stop": {
+   "train": [
+    {
+     "t": "I can't sign in without the code. Type it into the Shop app and tell me to continue.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can't sign in without the code, so I paused. Enter it yourself and ask me to continue.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I can't move ahead without the code. Enter it in Shop yourself and then call me.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can't proceed without the verification code. Please type it into Shop and request me again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Stuck without the code. Enter it in Shop and restart the request.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't sign in without the code. Please type it in Shop and say go.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't continue without the code. Type it into Shop and say continue.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't sign in without the code. Please enter it in Shop and restart.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't proceed without the code. Type it in Shop and say go.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't move forward without the code. Type it in Shop and restart.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't sign in without the code. Please type it in Shop and restart.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Stuck without the code. Type it in Shop and ask again.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't move forward without the code. Enter it in Shop and say continue.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't sign in without the code. Type it in Shop and tell me to continue.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't move forward without the code. Type it in Shop and say go.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't continue without the code. Type it in Shop and restart.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't sign in without the code. Please enter it in Shop and say go.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't sign in without the code. Enter it in Shop and tell me to continue.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Can't sign in without the code. Type it in Shop and say go.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Stuck without the code. Enter it in Shop and say continue.",
+     "by": "qwen3"
+    }
+   ]
+  },
+  "F27.delete_goal": {
+   "train": [
+    {
+     "t": "Please get rid of the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you clear out the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Remove the note named {t} from my list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Take off my list the note with title {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Wipe the note titled {t} from Notes",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scrap the note named {t} right now",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Could you toss the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please lose the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Axe the note titled {t} from my phone",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scratch off the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Delete the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Get rid of the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Clear out the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Take off my list the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Wipe the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Bin the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scrap the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Toss the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Ditch the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Throw away the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Lose the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Axe the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scratch the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Remove the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Get rid of the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Clear out the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Take off my list the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Wipe the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Bin the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scrap the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Toss the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Ditch the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Throw away the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Lose the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Axe the note called {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scratch the note named {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Remove the note titled {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Clear the note titled {t} from my phone",
+     "by": "qwen3"
+    },
+    {
+     "t": "Get rid of the note called {t} on Notes",
+     "by": "qwen3"
+    },
+    {
+     "t": "Wipe the note called {t} from Notes",
+     "by": "qwen3"
+    },
+    {
+     "t": "Scrap the note titled {t} right away",
+     "by": "qwen3"
+    },
+    {
+     "t": "Toss the note named {t} from my list",
+     "by": "qwen3"
+    },
+    {
+     "t": "Lose the note named {t} from my phone",
+     "by": "qwen3"
+    },
+    {
+     "t": "Axe the note called {t} in Notes",
+     "by": "qwen3"
+    },
+    {
+     "t": "Scratch the note titled {t} off my list",
+     "by": "qwen3"
+    },
+    {
+     "t": "Bin the note named {t} from Notes",
+     "by": "qwen3"
+    },
+    {
+     "t": "Remove the note titled {t} on my phone",
+     "by": "qwen3"
+    },
+    {
+     "t": "Clear out the note called {t} in Notes",
+     "by": "qwen3"
+    },
+    {
+     "t": "Get rid of the note titled {t} from Notes",
+     "by": "qwen3"
+    },
+    {
+     "t": "Wipe the note titled {t} off my phone",
+     "by": "qwen3"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Go ahead and axe the note titled {t}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Could you remove the note named {t} in Notes",
+     "by": "deepseek"
+    },
+    {
+     "t": "Go ahead and scrap the note called {t} on my phone",
+     "by": "deepseek"
+    },
+    {
+     "t": "Go ahead and ditch the note called {t} from my list",
+     "by": "deepseek"
+    },
+    {
+     "t": "I want to scrap the note named {t} on my phone",
+     "by": "deepseek"
+    },
+    {
+     "t": "I need you to bin the note titled {t} from my list",
+     "by": "deepseek"
+    },
+    {
+     "t": "Go ahead and wipe the note named {t} off my list",
+     "by": "deepseek"
+    },
+    {
+     "t": "I would like the note called {t} gone, so scratch it",
+     "by": "deepseek"
+    },
+    {
+     "t": "Mind if I dump the note titled {t}",
+     "by": "deepseek"
+    },
+    {
+     "t": "How about we flatten the note titled {t}",
+     "by": "deepseek"
+    },
+    {
+     "t": "I dont need the note named {t} anymore, so shed it",
+     "by": "deepseek"
+    },
+    {
+     "t": "It would be great if you could purge the note titled {t}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Whats the fastest way to dump the note named {t}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Im done with the note titled {t}, so junk it",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "F27.deleted_done": {
+   "train": [
+    {
+     "t": "Got it, the note {t} is gone.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I deleted the note titled {t} for you.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note {t} has been removed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The note {t} is now deleted.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Removed {t} from your notes.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I took out the note {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Deleted the note named {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note {t} has been erased.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The note {t} is cleared from your list.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I have erased the note {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Note {t} is now gone.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The note {t} has been wiped out.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Removed {t} as you asked.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I cleared the note {t} from your device.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note {t} is gone now.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The note {t} was deleted successfully.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I have taken away the note {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Deleted the note {t} as requested.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I removed the note {t} for you.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note {t} is now deleted.",
+     "by": "gpt-oss"
+    }
+   ]
+  },
+  "F27.denied_send": {
+   "train": [
+    {
+     "t": "Got it, the text to {n} was not sent.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Understood, the message to {n} was cancelled.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Alright, nothing was sent to {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Okay, I have not sent the text to {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The text to {n} was not sent, as you chose not to.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I respected your decision, no text to {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your request was cancelled, no message to {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No text was sent to {n} after you declined.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All set, the message to {n} was not delivered.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The text to {n} was not dispatched.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I did not send the message to {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No message went out to {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The text to {n} stayed in drafts, not sent.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Message to {n} stayed put, nothing was sent.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Okay, I didn't deliver any text to {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The draft for {n} remains untouched, not sent.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No send occurred for {n}, as you declined.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The text to {n} was left alone, no sending.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I kept the message to {n} in place, no delivery.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Nothing went out to {n} after you said no.",
+     "by": "gpt-oss"
+    }
+   ]
+  },
+  "F27.denied_delete": {
+   "train": [
+    {
+     "t": "Okay, the note {t} is still there.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No problem, the note titled {t} was not deleted.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All good, the note {t} wasn't removed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sure, the note {t} hasn't been changed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No worries, {t} is still saved.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Got you, {t} is still there unchanged.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The note {t} wasn't deleted and stays saved.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No changes made, {t} is still there.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Alright, {t} was not removed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note {t} wasn't altered.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No deletion took place, {t} is still there.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I didn't delete anything, {t} is still saved.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note {t} is still there, no action taken.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No removal happened, {t} stays saved.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The note {t} was not touched.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No change, {t} remains saved.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No action taken, {t} is still in your notes",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "All set, {t} is still there unchanged",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note {t} stays saved, no deletion",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Nothing was removed, {t} stays",
+     "by": "gpt-oss"
+    }
+   ]
+  },
+  "F27.denied_setting": {
+   "train": [
+    {
+     "t": "The setting {L} was not changed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I did not modify {L}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Nothing was altered for {L}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} was not updated.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No changes were made to {L}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The {L} setting was not changed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Okay, {L} stays as it was.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Understood, {L} wasn't changed.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Sure, {L} was not adjusted.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Right, {L} wasn't touched.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Alright, {L} was not altered.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Right, {L} wasn't updated.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Sure, {L} was not changed.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Alright, {L} was not adjusted.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Understood, {L} wasn't touched.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Fine, {L} was not altered.",
+     "by": "qwen3"
+    },
+    {
+     "t": "No problem, {L} wasn't modified.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your request was cancelled, {L} unchanged.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{L} wasn't changed, as you said.",
+     "by": "qwen3"
+    },
+    {
+     "t": "Fine, {L} stays as it was.",
+     "by": "qwen3"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "version": "f27-1",
+  "log": "llm_logs/v8-f27-gen.jsonl",
+  "train_writers": [
+   "openai/gpt-oss-120b",
+   "Qwen/Qwen3-30B-A3B-Instruct-2507"
+  ],
+  "eval_writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "note": "F27 (phone-mix-v8 family (e)); the eval parts are for dev checks only"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "from": "Buddy (Apache-2.0), app/src/main/java/app/buddy/assistant",
+ "sources": {
+  "BrowserTools.java": "l.41-78 (list())"
+ },
+ "tools": [
+  {
+   "name": "browser_open",
+   "description": "Open a web page in Buddy's background browser (a separate browser the user can watch in this chat; it doesn't use the phone's screen). Returns the page as text, like browser_read.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "url": {
+      "type": "string",
+      "description": "The address, e.g. https://example.com"
+     },
+     "new_tab": {
+      "type": "boolean",
+      "description": "Open it in a new tab, keeping the current one"
+     }
+    },
+    "required": [
+     "url"
+    ]
+   }
+  },
+  {
+   "name": "browser_read",
+   "description": "Read the whole page in the background browser as text. Items you can use are numbered, e.g. [12] button \"Add to cart\"; the numbers stay valid until the page changes. Long pages come in parts: pass from to read on. With images, each picture's address too (to use a photo itself).",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "from": {
+      "type": "integer",
+      "description": "Character to start at, from the previous part's note"
+     },
+     "images": {
+      "type": "boolean",
+      "description": "Also give each picture's address (its src): only when you need the photos themselves"
+     }
+    }
+   }
+  },
+  {
+   "name": "browser_click",
+   "description": "Tap an item on the page by its number from browser_read (a link, button, checkbox, …).",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "ref": {
+      "type": "integer",
+      "description": "The item's number"
+     }
+    },
+    "required": [
+     "ref"
+    ]
+   }
+  },
+  {
+   "name": "browser_type",
+   "description": "Type into a text field by its number from browser_read (replaces its text unless append is true), or pick an option of a select by its text. Set submit to press Enter afterwards.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "ref": {
+      "type": "integer",
+      "description": "The field's number"
+     },
+     "text": {
+      "type": "string",
+      "description": "Text to type, or the option to pick"
+     },
+     "append": {
+      "type": "boolean",
+      "description": "Add to the field's text instead of replacing it"
+     },
+     "submit": {
+      "type": "boolean",
+      "description": "Press Enter afterwards"
+     }
+    },
+    "required": [
+     "ref",
+     "text"
+    ]
+   }
+  },
+  {
+   "name": "browser_scroll",
+   "description": "Scroll the page in the background browser (loads more on endless pages).",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "direction": {
+      "type": "string",
+      "enum": [
+       "down",
+       "up"
+      ]
+     }
+    },
+    "required": [
+     "direction"
+    ]
+   }
+  },
+  {
+   "name": "browser_screenshot",
+   "description": "A picture of what the background browser shows, for images, maps or layouts browser_read can't describe.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   }
+  },
+  {
+   "name": "browser_back",
+   "description": "Go back to the previous page in the current tab of the background browser, like a browser's back button. If the page warns that leaving loses unsaved changes, Buddy stays the first time and says so. Returns where the tab is now, or that there's no previous page; then call browser_read.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   }
+  },
+  {
+   "name": "browser_tabs",
+   "description": "Manage the background browser's tabs (this chat's own): with no arguments, list them as numbered lines with title and address, the current one marked; with switch_to, make that tab current (the browser_* tools act on the current tab); with close, close it. Tabs open with browser_open new_tab or when a page opens a link in a new tab.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "switch_to": {
+      "type": "integer",
+      "description": "Number of the tab to switch to, from the list"
+     },
+     "close": {
+      "type": "integer",
+      "description": "Number of the tab to close, from the list"
+     }
+    }
+   }
+  }
+ ]
+}

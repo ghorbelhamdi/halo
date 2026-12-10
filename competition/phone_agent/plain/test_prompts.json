@@ -1,0 +1,4193 @@
+{
+ "_apart": {
+  "test_items_dropped_near_the_30": 5,
+  "test_sum_frames_dropped": 1,
+  "train_items_dropped_near_test_or_30": 341,
+  "train_sum_frames_dropped": 18
+ },
+ "knowledge": [
+  {
+   "cat": "knowledge",
+   "id": "2c2e43ea3215",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "212",
+      "lang": "en"
+     },
+     "user": "what is the boiling point of water in fahrenheit at sea level"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "934c064b55ca",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Islam",
+      "lang": "en"
+     },
+     "user": "which religion has the five pillars of faith"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "76510cccd587",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "206",
+      "lang": "en"
+     },
+     "user": "how many bones are in the adult human body"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "dc7c4b98afbd",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Christmas",
+      "lang": "en"
+     },
+     "user": "which holiday marks the birth of jesus christ"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "3efc7ba63948",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Fe",
+      "lang": "en"
+     },
+     "user": "what is the symbol for the element iron"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "d403bd7b2b09",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "William Shakespeare",
+      "lang": "en"
+     },
+     "user": "who wrote the play romeo and juliet"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "c9cec04a0784",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "cheetah",
+      "lang": "en"
+     },
+     "user": "what is the fastest land animal"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "7ff7e51c5ebb",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "carbon dioxide",
+      "lang": "en"
+     },
+     "user": "which gas do plants absorb during photosynthesis"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "a2c25a1cdb08",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Albert Einstein",
+      "lang": "en"
+     },
+     "user": "who developed the theory of relativity"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "2a895c458a36",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "vitamin D",
+      "lang": "en"
+     },
+     "user": "which vitamin is produced by the skin in sunlight"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "da687ad54953",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "100",
+      "lang": "en"
+     },
+     "user": "how many pennies make a pound"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "67b41baeff7f",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "gross domestic product",
+      "lang": "en"
+     },
+     "user": "what does gdp stand for"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "4242ec52ce08",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "jupiter",
+      "lang": "en"
+     },
+     "user": "which planet has the great red spot"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "9ca93380c8a4",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Pacific Ocean",
+      "lang": "en"
+     },
+     "user": "what is the deepest ocean in the world"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "86cfb532a7c7",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Italy",
+      "lang": "en"
+     },
+     "user": "which country invented pizza"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "c6bf793af30d",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "12",
+      "lang": "en"
+     },
+     "user": "how many inches are in a foot"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "6b0bdaf99cec",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "yen",
+      "lang": "en"
+     },
+     "user": "what is the currency of japan"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "74b1b757fb85",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "astronomy",
+      "lang": "en"
+     },
+     "user": "what is the study of stars and planets called"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "cf9b1d00370a",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Arctic Ocean",
+      "lang": "en"
+     },
+     "user": "which ocean is the smallest"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "f786cf9cb78f",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Big Ben",
+      "lang": "en"
+     },
+     "user": "what is the name of the famous clock tower in London"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "182c6251db84",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Brunelleschi",
+      "lang": "en"
+     },
+     "user": "who designed the dome of the Florence cathedral"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "79b868116c91",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Holi",
+      "lang": "en"
+     },
+     "user": "what is the name of the Hindu festival of colors"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "5f8a69e34530",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Monopoly",
+      "lang": "en"
+     },
+     "user": "which board game features properties like Park Place"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "dfdbb7ed2824",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Ramadan",
+      "lang": "en"
+     },
+     "user": "what is the name of the Islamic holy month of fasting"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "4a8fefe6ff13",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Venice",
+      "lang": "en"
+     },
+     "user": "which Italian city is famous for its canals"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "d1064faa669c",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "seismology",
+      "lang": "en"
+     },
+     "user": "what is the study of earthquakes called"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "7f5960bd5c7b",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Beethoven",
+      "lang": "en"
+     },
+     "user": "who composed the Ninth Symphony"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "7a2b1620b2b8",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Mayflower",
+      "lang": "en"
+     },
+     "user": "what is the name of the ship that carried the Pilgrims to America"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "6d0c70731433",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "herbivores",
+      "lang": "en"
+     },
+     "user": "what is the term for animals that eat only plants"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "eb647d8b1af5",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Vivaldi",
+      "lang": "en"
+     },
+     "user": "who composed the Four Seasons violin concertos"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "2d11f62b9534",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Zeus",
+      "lang": "en"
+     },
+     "user": "which greek god is the king of the gods"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "8729f92843d5",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "90",
+      "lang": "en"
+     },
+     "user": "how many degrees are in a right angle"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "8168182a7677",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Jordan",
+      "lang": "en"
+     },
+     "user": "which country is home to the ancient city of Petra"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "d229a01acfa5",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Diamond",
+      "lang": "en"
+     },
+     "user": "which is the hardest natural substance on earth"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "3acf64b88f59",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "100",
+      "lang": "en"
+     },
+     "user": "what is the boiling point of water in celsius at sea level"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "f2a737de78d7",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Brothers Grimm",
+      "lang": "en"
+     },
+     "user": "who wrote the fairy tale collection known as Grimms fairy tales"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "2ac68b690da2",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Amino acids",
+      "lang": "en"
+     },
+     "user": "which essential amino acid gives the name to the building blocks of proteins"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "2c24fa3dab43",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Paleontology",
+      "lang": "en"
+     },
+     "user": "what is the study of fossils called"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "b7013832281a",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Palace of Westminster",
+      "lang": "en"
+     },
+     "user": "which famous building in London houses the clock known as Big Ben"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "c2827f448158",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Iliad",
+      "lang": "en"
+     },
+     "user": "what is the title of the ancient greek epic attributed to Homer about the Trojan War"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "5384cf162402",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Red",
+      "lang": "en"
+     },
+     "user": "which color is at the top of a rainbow"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "c1dfc8e6404b",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "nectar",
+      "lang": "en"
+     },
+     "user": "what do bees collect from flowers to make honey"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "6b7992ef8c91",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "gravity",
+      "lang": "en"
+     },
+     "user": "what force pulls objects toward the earth"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "1d4dba0c4eb0",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "32",
+      "lang": "en"
+     },
+     "user": "how many teeth does a typical adult human have"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "945459e6a807",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "299792",
+      "lang": "en"
+     },
+     "user": "what is the speed of light in a vacuum in kilometers per second"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "bf58225fcdcc",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "France",
+      "lang": "en"
+     },
+     "user": "which country is the Eiffel Tower in"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "16d6a66a6384",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "World Wide Web",
+      "lang": "en"
+     },
+     "user": "what does the abbreviation www stand for"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "15690a197834",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "180",
+      "lang": "en"
+     },
+     "user": "how many degrees are in the sum of angles of a triangle"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "776471b3737c",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Nile",
+      "lang": "en"
+     },
+     "user": "which is the longest river in the world"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "bfc0c250a934",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "cacti",
+      "lang": "en"
+     },
+     "user": "what is the plural of the word cactus"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "492bae4d3a44",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Pegasus",
+      "lang": "en"
+     },
+     "user": "what is the name of the winged horse in greek mythology"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "a57c76c1ba9c",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Saffron",
+      "lang": "en"
+     },
+     "user": "which spice is made from the crocus flower"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "b8f79e9e79be",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Steven Spielberg",
+      "lang": "en"
+     },
+     "user": "who directed the film jaws"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "655ab587611a",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Cerberus",
+      "lang": "en"
+     },
+     "user": "what is the name of the three headed dog in greek myth"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "e345ab483725",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Japan",
+      "lang": "en"
+     },
+     "user": "which country is famous for sushi"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "0594145ec9bc",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Leo Tolstoy",
+      "lang": "en"
+     },
+     "user": "who wrote the novel war and peace"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "5a0cd4f39028",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Piano",
+      "lang": "en"
+     },
+     "user": "which instrument has keys pedals and strings inside a wooden case"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "d78fc5eb87e8",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Vitamin C",
+      "lang": "en"
+     },
+     "user": "which vitamin is found in citrus fruits"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "b1ed7ba6cdc1",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Mars",
+      "lang": "en"
+     },
+     "user": "what is the name of the roman god of war"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "7d041715a0c8",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Dead Sea",
+      "lang": "en"
+     },
+     "user": "which sea is the saltiest body of water on earth"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "2dff5a74fec9",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "The Game of Life",
+      "lang": "en"
+     },
+     "user": "which board game uses a spinner and plastic pieces shaped like cars"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "03c146204ab8",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "3.14",
+      "lang": "en"
+     },
+     "user": "what is the value of pi to two decimal places"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "1447fbe16ace",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Sputnik 1",
+      "lang": "en"
+     },
+     "user": "what was the first artificial satellite launched into space"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "bc6d7373c881",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Apollo 11",
+      "lang": "en"
+     },
+     "user": "which apollo mission first landed humans on the moon"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "d27b76119c3b",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "Wakanda",
+      "lang": "en"
+     },
+     "user": "what is the name of the fictional African country in black panther"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "ecc4059e7a9b",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "carbon dioxide",
+      "lang": "en"
+     },
+     "user": "which gas do plants absorb from the air for photosynthesis"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "c446b721cacf",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "femur",
+      "lang": "en"
+     },
+     "user": "what is the longest bone in the human body called"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "7661075e0a11",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "China",
+      "lang": "en"
+     },
+     "user": "which country built the Great Wall"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "171037e453cd",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "chess",
+      "lang": "en"
+     },
+     "user": "what is the name of the board game with a squared board and black and white pieces"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "651d7b26a6f9",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "nitrogen",
+      "lang": "en"
+     },
+     "user": "what is the main gas found in the air we breathe"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "14b3f9696e87",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "kidney",
+      "lang": "en"
+     },
+     "user": "which organ filters blood in the human body"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "de888c53ad6f",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "farfalle",
+      "lang": "en"
+     },
+     "user": "what is the name of the pasta shaped like little bows"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "715c121f7e69",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "rice",
+      "lang": "en"
+     },
+     "user": "which grain is used to make traditional risotto"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "64edf591ae81",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "lemon",
+      "lang": "en"
+     },
+     "user": "which citrus fruit is used to make traditional lemonade"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "knowledge",
+   "id": "292b00d9a488",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "knowledge",
+      "gold": "barometer",
+      "lang": "en"
+     },
+     "user": "what is the name of the instrument that measures air pressure"
+    }
+   ],
+   "unit": "know.closed.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  }
+ ],
+ "smalltalk": [
+  {
+   "cat": "smalltalk",
+   "id": "5bf51ed4dac6",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "hey buddy what are you good for"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "35f14d6ca6d0",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "can you help me with my phone stuff"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "4f622480bcd0",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "what kind of things can you help with"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "d88dc36fea2e",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "are you able to do stuff on my phone"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "47660bf73db8",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "what is it that you actually do"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "d54c1d4d5815",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "so what are you"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "4eaa9c2fc949",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "tell me what you can help me with"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "914d34812c51",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "can you do things on this phone or just talk"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "2b7cb89c0580",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "bit confused what are you exactly"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "f03ace8b1ab7",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "what sort of stuff can i ask you"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "3037d0292c01",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "do you actually control my phone"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "c46178be6c74",
+   "lang": "en",
+   "sub": "abilities",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "kind": "abilities",
+      "lang": "en"
+     },
+     "user": "explain what you are in simple words"
+    }
+   ],
+   "unit": "small.abilities.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "0ca0292f9feb",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "hit me with a joke about cheese"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "9b4e83ddf310",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "name one cool thing about elephants"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "e5d5636d45c4",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "i'm scared about my driving test, cheer me up"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "d6b9adc810fc",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "would you rather always be 10 minutes late or 20 minutes early?"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "8977c60af3e3",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "got a riddle for me that's not too hard?"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "fad789d4eb11",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "you're pretty good at this, thanks"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "6260c4371ff3",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "try a tongue twister about six slippery snails"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "17fa50c65842",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "can't sleep, any tricks?"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "4727adb495d5",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "just say a random number from 1 to 100"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "64330288108b",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "toss a coin for me real quick"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "744ffcbdf755",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "tell me an odd fact about bees"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "c6a18948e1f9",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "big exam friday, need a little boost"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "4e0446582a9a",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "would you rather only whisper or only shout?"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "5eb1e8fbe29d",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "throw me a quick brain teaser about twins"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "ce670ed10fe9",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "say one kind thing about my cooking"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "be7f8d15a6c9",
+   "lang": "en",
+   "sub": "chat",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "tongue twister with 'toy boat' please"
+    }
+   ],
+   "unit": "small.chat.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "c7cb317823f8",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "thanks a lot, bye"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "7dd511b555ba",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "okay, that's everything"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "6f2afc18cc7b",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "that's all, thank you"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "96cec85041a0",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "cheers, that's all i needed"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "964a01c09a67",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "brilliant, thank you"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "955ce9444bef",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "great, thanks for your help"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "ec057911ad05",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "okay, i'm done"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "1e0de0854db5",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "thanks for sorting that out"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "a403843471df",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "that's it, see you"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "a0c472801411",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "all done, thank you"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "f5b586f53c97",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "cheers, bye for now"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "f3fc78817cb5",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "great job, thanks"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "340e0040b153",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "okay, talk later"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "cd12fb8e59c3",
+   "lang": "en",
+   "sub": "close",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "that'll do, thanks"
+    }
+   ],
+   "unit": "small.close.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "f91c61cda4fc",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "good morning buddy"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "c8767c76ff4b",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "hey, are you hanging in there"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "8cb6d25ba3e7",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what kind of music do you like"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "65f2e6474589",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "do you ever get bored"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "a3adfe3bf4f2",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "hi buddy, how are you holding up"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "effce0be9c7a",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what's it like being an assistant"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "423ac3f33758",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "hey, do you dream"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "50c61504a68c",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "morning, how are you doing"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "dcbd879d57bd",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "you seem pretty chill"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "402a288f45af",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "do you enjoy helping people"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "437952572f44",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "hey buddy, how are you feeling right now"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "319fbc22e695",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what do you do when i'm not talking to you"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "1a14fe20e759",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "good afternoon, how are things"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "smalltalk",
+   "id": "ecfe46edbc51",
+   "lang": "en",
+   "sub": "greet",
+   "turns": [
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "are you having a good one"
+    }
+   ],
+   "unit": "small.greet.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "a96a316474f4",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "Ephemeral means lasting for a very short time; fleeting.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what does the word ephemeral mean"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "fleeting",
+      "lang": "en"
+     },
+     "user": "give me another word that means the same thing"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "1c5a93379154",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "17 times 24 is 408.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what's 17 times 24"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "51",
+      "lang": "en"
+     },
+     "user": "divide that by 8"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "de1b501c51dc",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "The capital of Australia is Canberra.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "capital of australia"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "Sydney",
+      "lang": "en"
+     },
+     "user": "what's the biggest city there instead"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "1753168cc966",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "Soft rain on the roof, silver threads from a gray sky, the earth drinks it in.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "can you write me a haiku about rain"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "now do one about snow"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "1842efdd43ab",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "The chemical symbol for gold is Au.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what is the chemical symbol for gold"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "Ag",
+      "lang": "en"
+     },
+     "user": "and for silver"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "69486b760717",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "A hexagon has six sides.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "how many sides does a hexagon have"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "12",
+      "lang": "en"
+     },
+     "user": "so how many sides would two of them have together"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "880f281ce3f5",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "The past tense of go is went.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what's the past tense of go"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "ate",
+      "lang": "en"
+     },
+     "user": "and the past tense of eat"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "164b71a18914",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "Canberra is the capital of Australia, not Sydney.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what's the capital of australia"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "8",
+      "lang": "en"
+     },
+     "user": "how many letters are in that word"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "673fb83fc8f8",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "17 times 6 is 102.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "whats 17 times 6"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "yes",
+      "lang": "en"
+     },
+     "user": "is that bigger than 99"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "c5bdd591106a",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "Loquacious means very talkative.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what does the word loquacious mean"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "talkative",
+      "lang": "en"
+     },
+     "user": "whats a synonym for it"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "9ee9a81d2aaa",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "Water boils at 100 degrees Celsius at sea level.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "whats the boiling point of water in celsius"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "212",
+      "lang": "en"
+     },
+     "user": "and in fahrenheit"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "f4b46c50e5ce",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "A hexagon has six sides.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "how many sides does a hexagon have"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "octagon",
+      "lang": "en"
+     },
+     "user": "whats a shape with eight called"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "d549dc8527f5",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "Neil Armstrong was the first person to walk on the Moon, in 1969.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "who was the first person to walk on the moon"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "Apollo 11",
+      "lang": "en"
+     },
+     "user": "what was the mission called"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "3ee6afd534aa",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "Portuguese is the official language of Brazil.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "what language is spoken in brazil"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "Brasilia",
+      "lang": "en"
+     },
+     "user": "whats the capital of that country"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "662f21186cfe",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "The capital of Australia is Canberra.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "capital of australia"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "no",
+      "lang": "en"
+     },
+     "user": "is it bigger than sydney"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "7220ffb0f3d7",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "17 times 6 is 102.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "whats 17 times 6"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "gold": "120",
+      "lang": "en"
+     },
+     "user": "and if i add 18 to that"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "followup",
+   "id": "e619b67d69ff",
+   "lang": "en",
+   "turns": [
+    {
+     "reply": "The moon glows white in quiet night, a silver lamp of gentle light.",
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "give me a short rhyme about the moon"
+    },
+    {
+     "spec": {
+      "cat": "smalltalk",
+      "lang": "en"
+     },
+     "user": "now do one about the sun"
+    }
+   ],
+   "unit": "followup.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  }
+ ],
+ "sums": [
+  {
+   "cat": "sums",
+   "id": "4af71c14c45a-0",
+   "lang": "en",
+   "sub": "add",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 10139
+     },
+     "user": "what's 8276 + 1863"
+    }
+   ],
+   "unit": "sums.add.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "0a8213b6aa18-1",
+   "lang": "en",
+   "sub": "add",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 9517
+     },
+     "user": "quick math: 5219 + 4298"
+    }
+   ],
+   "unit": "sums.add.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "ac1c2e440f62-2",
+   "lang": "en",
+   "sub": "add",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 4829
+     },
+     "user": "i need the total of 4440 and 389"
+    }
+   ],
+   "unit": "sums.add.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "02eb916bd333-3",
+   "lang": "en",
+   "sub": "add",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 7265
+     },
+     "user": "help me out, what does 5602 plus 1663 equal"
+    }
+   ],
+   "unit": "sums.add.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "568645b63faf-4",
+   "lang": "en",
+   "sub": "add",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 6826
+     },
+     "user": "if i have 2284 and get 4542 more how many do i have"
+    }
+   ],
+   "unit": "sums.add.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "c0c31b72ae4b-5",
+   "lang": "en",
+   "sub": "add",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 9107
+     },
+     "user": "what do 6255 and 2852 add up to"
+    }
+   ],
+   "unit": "sums.add.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "69114b405bfc-6",
+   "lang": "en",
+   "sub": "c_f",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 87.8
+     },
+     "user": "what is 31 c in f"
+    }
+   ],
+   "unit": "sums.c_f.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "788f34e4ff19-7",
+   "lang": "en",
+   "sub": "c_f",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 100.4
+     },
+     "user": "convert 38 celsius to fahrenheit please"
+    }
+   ],
+   "unit": "sums.c_f.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "d75890510f33-8",
+   "lang": "en",
+   "sub": "c_f",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 41.0
+     },
+     "user": "can you tell me how warm 5 degrees celsius is in fahrenheit"
+    }
+   ],
+   "unit": "sums.c_f.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "4812a0be7fbb-9",
+   "lang": "en",
+   "sub": "c_f",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 30.2
+     },
+     "user": "i need -1 celsius converted to fahrenheit"
+    }
+   ],
+   "unit": "sums.c_f.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "d25320c57d31-10",
+   "lang": "en",
+   "sub": "c_f",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 105.8
+     },
+     "user": "how hot is 41 celsius in fahrenheit"
+    }
+   ],
+   "unit": "sums.c_f.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "d6bea8d2f381-11",
+   "lang": "en",
+   "sub": "c_f",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 66.2
+     },
+     "user": "quick one, 19 degrees c to f?"
+    }
+   ],
+   "unit": "sums.c_f.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "8d35d79b0351-12",
+   "lang": "en",
+   "sub": "cm_in",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 43.700787
+     },
+     "user": "how many inches is 111 cm"
+    }
+   ],
+   "unit": "sums.cm_in.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "f91de61af392-13",
+   "lang": "en",
+   "sub": "cm_in",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 1.181102
+     },
+     "user": "convert 3 centimetres to inches please"
+    }
+   ],
+   "unit": "sums.cm_in.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "c281ecdc3c86-14",
+   "lang": "en",
+   "sub": "cm_in",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 19.291339
+     },
+     "user": "can you tell me 49 cm in inches"
+    }
+   ],
+   "unit": "sums.cm_in.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "1b25a318a846-15",
+   "lang": "en",
+   "sub": "cm_in",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 20.472441
+     },
+     "user": "52 centimetres equals how many inches"
+    }
+   ],
+   "unit": "sums.cm_in.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "adba3699d23c-16",
+   "lang": "en",
+   "sub": "cm_in",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 61.417323
+     },
+     "user": "i need 156 centimetres converted into inches"
+    }
+   ],
+   "unit": "sums.cm_in.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "8d939419fffe-17",
+   "lang": "en",
+   "sub": "cm_in",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 69.291339
+     },
+     "user": "quick one, 176 cm is how many inches"
+    }
+   ],
+   "unit": "sums.cm_in.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "d4a01a60b80f-18",
+   "lang": "en",
+   "sub": "div",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 59.0
+     },
+     "user": "can you work out 118 over 2 for me"
+    }
+   ],
+   "unit": "sums.div.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "b76f733a9f8e-19",
+   "lang": "en",
+   "sub": "div",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 72.0
+     },
+     "user": "divide 1368 by 19 please"
+    }
+   ],
+   "unit": "sums.div.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "38a762c00a13-20",
+   "lang": "en",
+   "sub": "div",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 15.0
+     },
+     "user": "if i split 225 into 15 equal parts how much is each"
+    }
+   ],
+   "unit": "sums.div.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "ba3ce0cbe28e-21",
+   "lang": "en",
+   "sub": "div",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 57.0
+     },
+     "user": "1311 divided by 23 equals what"
+    }
+   ],
+   "unit": "sums.div.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "5461b2d6bb52-22",
+   "lang": "en",
+   "sub": "div",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 21.0
+     },
+     "user": "hey buddy what do you get for 420 by 20"
+    }
+   ],
+   "unit": "sums.div.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "60a4293cb46e-23",
+   "lang": "en",
+   "sub": "div",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 24.0
+     },
+     "user": "need help with 336 split 14 ways"
+    }
+   ],
+   "unit": "sums.div.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "b0cecc88e459-24",
+   "lang": "en",
+   "sub": "f_c",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 18.888889
+     },
+     "user": "what is 66 degrees fahrenheit in celsius"
+    }
+   ],
+   "unit": "sums.f_c.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "34e3aee81e91-25",
+   "lang": "en",
+   "sub": "f_c",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 17.222222
+     },
+     "user": "hey buddy how many celsius is 63 degrees fahrenheit"
+    }
+   ],
+   "unit": "sums.f_c.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "da96fa4d82c3-26",
+   "lang": "en",
+   "sub": "f_c",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 40.0
+     },
+     "user": "i need 104 fahrenheit in celsius"
+    }
+   ],
+   "unit": "sums.f_c.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "0e5e60285fbd-27",
+   "lang": "en",
+   "sub": "f_c",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 13.333333
+     },
+     "user": "can you tell me what 56 f is in c"
+    }
+   ],
+   "unit": "sums.f_c.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "eaab412e0761-28",
+   "lang": "en",
+   "sub": "f_c",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": -1.111111
+     },
+     "user": "quick one: 30 degrees fahrenheit equals what in celsius"
+    }
+   ],
+   "unit": "sums.f_c.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "21120b46e4e7-29",
+   "lang": "en",
+   "sub": "f_c",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 9.444444
+     },
+     "user": "translate 49 fahrenheit into celsius for me"
+    }
+   ],
+   "unit": "sums.f_c.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "fec86f5bb60f-30",
+   "lang": "en",
+   "sub": "ft_m",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 52.1208
+     },
+     "user": "quick maths help, 171 feet equals how many metres"
+    }
+   ],
+   "unit": "sums.ft_m.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "1d1ad1f4e7e0-31",
+   "lang": "en",
+   "sub": "ft_m",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 56.9976
+     },
+     "user": "187 feet to metres, thanks"
+    }
+   ],
+   "unit": "sums.ft_m.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "598b034a61d3-32",
+   "lang": "en",
+   "sub": "ft_m",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 1.2192
+     },
+     "user": "tell me the metre value for 4 feet"
+    }
+   ],
+   "unit": "sums.ft_m.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "0de15c487705-33",
+   "lang": "en",
+   "sub": "ft_m",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 41.148
+     },
+     "user": "how much is 135 feet when converted to metres"
+    }
+   ],
+   "unit": "sums.ft_m.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "f4d7e92a606f-34",
+   "lang": "en",
+   "sub": "ft_m",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 57.912
+     },
+     "user": "stuck on a measurement, 190 feet into metres"
+    }
+   ],
+   "unit": "sums.ft_m.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "993731fae460-35",
+   "lang": "en",
+   "sub": "ft_m",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": false,
+      "lang": "en",
+      "value": 69.1896
+     },
+     "user": "metres please, from 227 feet"
+    }
+   ],
+   "unit": "sums.ft_m.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "e52e5fdbad95-36",
+   "lang": "en",
+   "sub": "h_min",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 240
+     },
+     "user": "convert 4 hours to minutes for me"
+    }
+   ],
+   "unit": "sums.h_min.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "acd00660cc01-37",
+   "lang": "en",
+   "sub": "h_min",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 45.0
+     },
+     "user": "I've got 0.75 hours of free time, how many minutes is that"
+    }
+   ],
+   "unit": "sums.h_min.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "79cca687c359-38",
+   "lang": "en",
+   "sub": "h_min",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 45.0
+     },
+     "user": "if something lasts 0.75 hours how many minutes is that"
+    }
+   ],
+   "unit": "sums.h_min.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "sums",
+   "id": "201e0b26b476-39",
+   "lang": "en",
+   "sub": "h_min",
+   "turns": [
+    {
+     "spec": {
+      "cat": "sums",
+      "exact": true,
+      "lang": "en",
+      "value": 180
+     },
+     "user": "need to know minutes for 3 hours"
+    }
+   ],
+   "unit": "sums.h_min.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  }
+ ],
+ "writing": [
+  {
+   "cat": "writing",
+   "id": "22795c55ee4d",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a haiku about a cat watching snow fall"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "c5830a73f450",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a caption for a photo of a sunset over the ocean"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "bb4ca7c96072",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "need a limerick about a goat who eats everything"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "352e5ba8ae2c",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a two-line apology for arriving late to a meeting"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "a8aa1515222b",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "three name ideas for a new coffee shop"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "5903cb0c76d3",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a short poem about a candle burning down"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "530ab5085f39",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "make a slogan for a bike repair shop"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "f9a1d40f2055",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a haiku about a spider building a web"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "c60146469521",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "need a toast for a coworker's last day"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "03e487615f64",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "three ideas for a weekend with no plans"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "e5b0861c6eac",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a limerick about a pig who loves mud"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "b692a82ff6b5",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a caption for a photo of a snowy cabin"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "c11beb8ede18",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "need a two-line congrats for finishing a marathon"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "3c67a36348c8",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a short poem about a paper boat in a stream"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "cf5b3fc7eca7",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "three name ideas for a book club"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "bc9a41d56163",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "make a riddle about a towel that never dries"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "ff1c3daaf659",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a haiku about thunder in the distance"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "1e60cb860350",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a line for a birthday card for a twin"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "8c1590d5f72b",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "need a slogan for a tiny bakery"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "4ac614d95463",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a two-line apology for breaking a mug"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "c6565c388717",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a limerick about a duck who wears boots"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "624bee0b2dad",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "three meal ideas for breakfast with only eggs"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "921323f4f30a",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a short poem about a kite stuck in a tree"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "026b5d768017",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "need a first line of a story about a found diary"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "a6ad32d5c515",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a haiku about a candle at midnight"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "5d9363f8ffc2",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a haiku about a cat watching snow through glass"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "5432fea47319",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a limerick about a goat who learned to skateboard"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "6b1a7a304f3e",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "need a birthday line for a friend who loves dad jokes"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "8c21a42450a0",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "three name ideas for a new book club"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "84abf60847e6",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a slogan for a tiny bakery on a side street"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "2ae1ea04f92c",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "make a two-line apology for arriving late to lunch"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "6524161c068e",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a short riddle about a mirror that shows the past"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "a819ddc0390b",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a haiku about steam rising from a bowl of soup"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "8a7af540394a",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "three weekend ideas that cost almost nothing"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "61a99515ce6b",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "give me a limerick about a snail who runs a marathon"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "4aaa3846eb3c",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "need a line for a thank-you card for a rides home from work"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "156aec451023",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a first line for a story set in a lighthouse"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "aa1031a4eb62",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "make a caption for a photo of my dog wearing a sweater"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "4a7690c6aabb",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "three ideas for breakfast using only eggs and bread"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "cat": "writing",
+   "id": "54bbde16ca0c",
+   "lang": "en",
+   "sub": null,
+   "turns": [
+    {
+     "spec": {
+      "cat": "writing",
+      "lang": "en"
+     },
+     "user": "write a haiku about a kite stuck in a tree"
+    }
+   ],
+   "unit": "writing.en",
+   "writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  }
+ ]
+}

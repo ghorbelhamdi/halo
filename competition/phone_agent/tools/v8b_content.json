@@ -1,0 +1,1093 @@
+{
+ "lists": {
+  "FU.contact": {
+   "train": [
+    {
+     "t": "Can you also give me the {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "And what's the {w} for them?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What about the {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Could you tell me their {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do they have a {w} listed?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I need the {w} as well.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the {w} for the same contact.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the {w} on their card?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Also, what's their {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is there a {w} for that person?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me the {w} please.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do you know their {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find the {w} for them.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the {w} for this contact.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Could you fetch the {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the other {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do they have a {w} saved?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "And the {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What is their {w} again?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I also need the {w}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What {w} do they have?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do you have their {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you pull up the {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the {w} details.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What is the {w} for that contact?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Could you share the {w}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me their {w} please.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do you have the {w} on file?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "And the {w} for them?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the {w} they use?",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Any chance you have the {w}?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Mind sharing the {w} too?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Let me get the {w} as well.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Can I get the {w}?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Where can I find the {w}?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Got the {w} handy?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Is the {w} available?",
+     "by": "deepseek"
+    },
+    {
+     "t": "I'd like the {w} next.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Need to see the {w} too.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Any idea what the {w} is?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Please read out the {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Got a {w} on record?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Would you pass along the {w}?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Okay, now the {w}.",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "FU.msg": {
+   "train": [
+    {
+     "t": "What did {f} say right before that?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you show the message that came just before {f}'s last one?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the text {f} wrote earlier in the chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What was {f}'s previous message?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the line {f} sent before the one you just read.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me the chat entry right before {f}'s latest reply.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What did {f} type right before that message?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I need the message {f} sent earlier, before the one you mentioned.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What was the content of {f}'s message before this?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you pull up the text {f} posted just before that?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show the chat line just before {f}'s recent message.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What was {f}'s earlier message in this thread?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the text {f} sent right before the last one.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What did {f} say prior to that?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the message {f} posted before the one you just read.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What was the previous line from {f}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you fetch the message {f} wrote before this?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What did {f} write right before the latest reply?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me the earlier message from {f} in this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What was the chat entry right before {f}'s last text?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the prior message from {f}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What did {f} type before the one you just showed me?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you display the message {f} sent before that?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What was {f}'s text before this one?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show the previous chat line from {f}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What did {f} say just before the recent message?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I want to see the message {f} wrote before that.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What was the earlier text from {f}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the line {f} posted right before the last one.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What did {f} write before the current message?",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Before that one, what had {f} written?",
+     "by": "deepseek"
+    },
+    {
+     "t": "What came right before it from {f}?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Earlier still, what did {f} send?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Show me the one just before that from {f}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Show me what {f} wrote one message earlier.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Before that, what had {f} typed?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Can I see the one {f} sent before it?",
+     "by": "deepseek"
+    },
+    {
+     "t": "What had {f} said earlier?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Earlier, what did {f} type?",
+     "by": "deepseek"
+    },
+    {
+     "t": "What had {f} posted just before that?",
+     "by": "deepseek"
+    },
+    {
+     "t": "What had {f} sent earlier than that?",
+     "by": "deepseek"
+    },
+    {
+     "t": "What did {f} write just prior?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Can I see the earlier one from {f}?",
+     "by": "deepseek"
+    },
+    {
+     "t": "What was the message before that one from {f}?",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "FU.setting": {
+   "train": [
+    {
+     "t": "Is {L} currently enabled?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you tell me if {L} is on?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the status of {L}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} turned on right now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check whether {L} is active, please.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do I have {L} switched on?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} set to on?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} currently off?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Let me know if {L} is enabled.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} turned off at the moment?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me if {L} is on or off.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is the {L} feature on?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is the {L} setting currently off?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} active right now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} on right now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you confirm {L} is off?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} enabled on the phone?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} disabled?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} presently on?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} currently set to off?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} switched on?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} turned off?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you see if {L} is active?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} on or off right now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} currently enabled or disabled?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check if {L} is on, please.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} currently disabled?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} currently active?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} set to enabled?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {L} set to disabled?",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "I just want to know if {L} is off.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Any idea if {L} is turned on?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Has {L} been left on?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Mind telling me if {L} is disabled?",
+     "by": "deepseek"
+    },
+    {
+     "t": "I'd like to know if {L} is switched off.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Is it true that {L} is on?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Would you say {L} is currently on?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Is there a way to know if {L} is active?",
+     "by": "deepseek"
+    },
+    {
+     "t": "I only need to know if {L} is on.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Is it the case that {L} is off?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Just wondering whether {L} happens to be off.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Could you tell me the state of {L}?",
+     "by": "deepseek"
+    },
+    {
+     "t": "I'm curious if {L} is enabled at the moment.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Just to be clear, is {L} off?",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "ERR.locked": {
+   "train": [
+    {
+     "t": "I can't act because the phone is locked. Unlock it and try again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The device is locked, so nothing was done. Please unlock and resend.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can't complete that while the screen is locked. Unlock and repeat the request.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your phone is locked, so I couldn't do anything. Unlock it and tell me again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I was unable to act because the phone is locked. Unlock it and repeat the request.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Phone locked; nothing was performed. Unlock and try again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The phone is locked, so I couldn't finish that. Unlock and resend.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Action blocked by lock screen. Unlock your phone and ask again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your phone's locked, so I couldn't do it. Unlock and request again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't do anything while the device is locked. Unlock and try once more.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The screen is locked, so I didn't do anything. Unlock and ask again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can't proceed because the phone is locked. Please unlock and repeat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Phone locked, therefore no action taken. Unlock and resend your command.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your phone is locked, so I couldn't complete the task. Unlock and ask again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't act because the phone is locked. Unlock and send the request again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can't do that while the device is locked. Unlock and ask again.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No luck, the lock screen is in the way. Unlock the phone and tell me what you need again.",
+     "by": "glm"
+    },
+    {
+     "t": "Still locked, so I could not touch anything. Unlock the phone and resend your ask.",
+     "by": "glm"
+    }
+   ],
+   "eval": []
+  },
+  "ERR.bg": {
+   "train": [
+    {
+     "t": "I couldn't complete that request because {why}. You can try again or disable background mode for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, {why} prevented me from doing it. Try again or switch off background mode here.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I wasn't able to act since {why}. Please give it another go or turn off background mode for this conversation.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't run that because {why}. Try once more or turn background mode off for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "That didn't work due to {why}. You can try again or turn off background mode for this session.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, I couldn't do it as {why}. You might retry or disable background mode for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The action failed because {why}. You can attempt again or turn background mode off for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I was unable to process that since {why}. Try again or turn off background mode for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "That didn't go through because {why}. Give it another try or disable background mode for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't handle the request, {why}. Please try again or switch background mode off for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, {why} blocked me. You can retry or turn background mode off for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't complete the task as {why}. Try again later or turn off background mode for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "That didn't work due to {why}. You may try again or disable background mode for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't do it because {why}. Please try again or switch background mode off for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, I couldn't act because {why}. Try again or disable background mode for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The request failed due to {why}. Please try again or turn background mode off for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I wasn't able to finish that since {why}. You may try again or switch off background mode for this chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "That couldn't be done because {why}. Try once more or turn background mode off for this chat.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": []
+  },
+  "ERR.stopped": {
+   "train": [
+    {
+     "t": "Okay, I've paused the action. I didn't finish, so let me know what you'd like to do next.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Got it, I've halted the process. It wasn't done yet. How can I help you further?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I've paused the request. It wasn't finished. What should I do for you now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Alright, I've stopped midway. I haven't completed it. What would you like me to do now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Process paused, not finished. How would you like to continue?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I stopped the task before it finished. What would you like me to handle next?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Okay, I've interrupted the activity. It's not complete. What should I do now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I've paused the work, but it's unfinished. What would you like me to do next?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Operation stopped, not completed. How can I assist you now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Action halted before finishing. What would you like to try next?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The task is stopped and still pending. What would you like me to do?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I've stopped the current job. It didn't finish. What do you need next?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Stopped midway, still incomplete. What's your next command?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The process is paused and not done. Let me know what to do next.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Okay, I stopped it before finishing. What would you like me to handle now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Task paused and incomplete. What would you like me to do next?",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": []
+  },
+  "ERR.unreadable": {
+   "train": [
+    {
+     "t": "I couldn't finish the request because {a} kept hiding the screen. You might have to try that step yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, I couldn't read {a}'s screen twice in a row, so the task wasn't completed. Please handle that part manually.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The app {a} didn't load enough for me to finish. You'll need to perform that action yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I wasn't able to capture {a}'s view twice, so I couldn't complete the job. You may need to do it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Because {a} kept changing its screen, I couldn't finish the task. Please try that step on your own.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't get past the screen in {a} two times, so the request wasn't done. You might have to do it manually.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The screen in {a} wasn't readable twice, so I stopped. You may need to complete that step yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I hit a roadblock with {a} as its screen vanished, so I couldn't finish. Please handle that part yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Unfortunately I couldn't read {a} twice, so the action wasn't completed. You might need to do it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I wasn't able to see {a}'s screen a second time, so I stopped. You may have to perform that step manually.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't complete the request because {a} wouldn't stay on the screen. You may need to do that yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, I couldn't read {a} twice, so the task remains incomplete. You might have to do it manually.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Because {a} kept changing screens, I couldn't finish. Please perform that step yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't get a second look at {a}'s screen, so I stopped. You may need to handle that part yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I wasn't able to read {a} twice in a row, so the job wasn't done. Please try that part manually.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, {a} kept hiding its screen and I couldn't finish. You may need to complete that step yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't finish because {a} wouldn't stay on the screen for a second read. Please do that step yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The app {a} prevented a second screen read, so I couldn't finish. You might need to handle it yourself.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": []
+  },
+  "ERR.field": {
+   "train": [
+    {
+     "t": "I couldn't finish because the field in {a} won't accept the text. Please try typing it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The text couldn't be entered in {a}. Could you type it manually?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, {a} rejected the input. You may need to enter it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The field in {a} didn't accept the characters. Could you enter it yourself?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Unable to complete the action; {a} won't accept the text. Please type it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I ran into a limit in {a} and couldn't finish. Can you type it manually?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The app {a} blocked the entry, so I couldn't finish. Please type it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, {a} won't let me input the text. You might need to type it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't finish because {a} rejected the input. Please try typing it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The text won't go into {a}. Could you enter it manually?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Unfortunately {a} blocked the entry. You need to type it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't complete the request; {a} won't accept the text. Try typing it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The field in {a} is not letting me finish. Please type it manually.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Sorry, I can't finish because {a} rejected the input. You should type it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I ran into an issue with {a} not accepting the text. Please type it yourself.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The app {a} won't accept the text, so I couldn't finish. Try typing it yourself.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": []
+  },
+  "NUDGE": {
+   "train": [
+    {
+     "t": "look it up now",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search the web",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "can you check online",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "find that info",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "look it up for me",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search it quickly",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "check the internet",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search the net",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "look up the details",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "find that online",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "can you search that",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please look it up",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search it for me",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "check the latest info",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search the web now",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "find the answer online",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "look it up quickly",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "look up the facts",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search the internet for it",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "get the info online",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "look it up in a sec",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search that right now",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "check it on the web",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search for that",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "can you fetch it online",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "look it up asap",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search it now",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please check online",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "find the latest details",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "look it up fast",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search for the answer",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "check online now",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search the latest info",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "look it up on the net",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "can you find it online",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search quickly",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "please search it",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "look up the answer",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "search on the internet",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "check the web now",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": []
+  }
+ },
+ "meta": {
+  "log": "llm_logs/v8b-gen.jsonl",
+  "train_writers": [
+   "openai/gpt-oss-120b",
+   "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "zai-org/GLM-5.3-Flash"
+  ],
+  "eval_writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+ }
+}

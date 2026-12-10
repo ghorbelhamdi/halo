@@ -1,0 +1,62 @@
+# SFT recipe for Qwen3.5 (dense: 2B, 4B) on the phone-agent conversations. Same data, schedule and loss as
+# sft-gemma4-e2b.yaml (the values of the submitted Gemma runs, v2 to v7: lr 5e-6, 100 warmup steps, 4
+# accumulated rows per step); what differs is the model's own format:
+#   - the assistant marker of Qwen's chat template;
+#   - no pad_token and no attn_implementation: the tokenizer's own pad token and Halo's choice of attention
+#     backend for this family are used;
+#   - the data must have the tools' natural key order (`train/build_mix.py --tool_keys natural`, or
+#     `tools/natural_keys.py` for a mix that was built sorted): Qwen's template prints the tool list as JSON,
+#     so the key order in the rows has to be the one a client sends.
+# The checkpoint's own chat template renders every assistant turn after the user's request with an empty
+# thinking block, which is what the model is served with here (thinking off: the request option that train/brev_eval.sh and `--extra` of modal_app.py::suite send).
+
+# On Hopper GPUs (H100, H200) the 1.3.0 image needs a newer Halo source laid over it: HALO_SRC, see run_sft.sh.
+# Launch: RECIPE=sft-qwen3.5.yaml HALO_SRC=... bash train/run_sft.sh RUN Qwen/Qwen3.5-2B DATA OUT
+# (train/brev_qwen.sh does all of it on a rented GPU machine). run_sft.sh replaces the model and the paths below.
+
+model_name_or_path: Qwen/Qwen3.5-2B
+
+# --- Dataset ---
+# One row per conversation: `prompt` = system, user, then assistant tool calls and tool results in OpenAI
+# shape, ending with the assistant's report; `tools` = the tool list as JSON text.
+dataset:
+- /mnt/halo/data/phone-mix/train.jsonl
+conversation_field: prompt
+tools_field: tools
+train_on_completions_only: true        # the loss covers the assistant's calls and reports only
+assistant_message_template: "<|im_start|>assistant\n"
+
+# --- Attention & length ---
+packing: true
+max_length: 16384                      # 98-99% of the conversations fit (tools/token_lengths.py); longer rows are dropped
+
+# --- Training ---
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+gradient_checkpointing: true
+num_train_epochs: 1.0
+seed: 0
+
+# --- Optimizer & LR schedule ---
+learning_rate: 5.0e-06                 # full fine-tune; with use_peft: true use 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 100
+
+# --- PEFT ---
+use_peft: false
+
+# --- Checkpointing & evaluation ---
+# No evaluation pass inside training: on an 80 GB card the pass ran out of memory on top of the training
+# state at 16,384 tokens (first run, step 400, before anything was saved). The phone eval is the measure.
+save_steps: 600
+eval_strategy: "no"
+save_total_limit: 2
+save_only_model: true
+output_dir: /mnt/halo/checkpoints/qwen3.5-phone
+
+# --- Logging ---
+logging_steps: 5
+logging_first_step: true
+report_to: none
+remove_unused_columns: false
+dataloader_num_workers: 2

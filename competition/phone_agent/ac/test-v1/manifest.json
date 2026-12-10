@@ -1,0 +1,72 @@
+{
+ "by_subsplit": {
+  "IDD": {
+   "episodes": 619,
+   "rows": 2893
+  },
+  "app_unseen": {
+   "episodes": 547,
+   "rows": 2482
+  },
+  "category_unseen": {
+   "episodes": 614,
+   "rows": 2892
+  },
+  "task_unseen": {
+   "episodes": 714,
+   "rows": 3390
+  }
+ },
+ "by_turn": {
+  "action": 5141,
+  "confirm": 269,
+  "final": 922
+ },
+ "checked_against": [
+  {
+   "path": "phone-mix-v8/train.jsonl",
+   "sha256": "533271bf6030f461b67547732346372a6b12d3ffecb295a3d1fb5d6f0a44b00c"
+  },
+  {
+   "path": "phone-mix-v8-last/train.jsonl",
+   "sha256": "e49158f5c4098e9c02313d4be53b5b950965e3ea63cf9ae4b52602166ab659f7"
+  },
+  {
+   "path": "parts/endings/ac/a4_ac_final.jsonl",
+   "sha256": "e1f5b68d207baea8c4442f2b43c435d6d0939a2121d1a87d1e219b7b69fdce4f"
+  },
+  {
+   "path": "parts/endings/ac/a5_ac_cont.jsonl",
+   "sha256": "f1298fe2bddb2eddc22831051c283e727317bec608b8c77ead911cc09d58b1d3"
+  }
+ ],
+ "data_sha256": "ce017988ed637d5e1aa243d50eef65da49132f6d7d3a73eb027104fd1566c1ac",
+ "episodes": 1350,
+ "inputs": {
+  "IDD": {
+   "bytes": 60165433,
+   "path": "out/v1_filled/test_IDD/steps.jsonl",
+   "rows": 2893,
+   "sha256": "24a1ad804f337e30f1b11b3907f66e5812cfd752b5ab0af47c08ab89fce5a710"
+  },
+  "app_unseen": {
+   "bytes": 47299498,
+   "path": "out/v1_filled/test_app_unseen/steps.jsonl",
+   "rows": 2482,
+   "sha256": "588250c087534641461287490e00fd2caef7a4d2ff87d29b528f0c3c9e166e11"
+  },
+  "category_unseen": {
+   "bytes": 58381746,
+   "path": "out/v1_filled/test_category_unseen/steps.jsonl",
+   "rows": 2892,
+   "sha256": "62db244967d80c8aaca20c7d9546aa26e350d9f35e712b77594ab7ac8ca8a1b0"
+  },
+  "task_unseen": {
+   "bytes": 67655765,
+   "path": "out/v1_filled/test_task_unseen/steps.jsonl",
+   "rows": 3390,
+   "sha256": "f289878bf7c11c9a6c8c2f666749b731ab3bc5a61ba48d54df3c9f51ddabfb2c"
+  }
+ },
+ "rows": 6332
+}

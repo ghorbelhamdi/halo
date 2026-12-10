@@ -1,0 +1,241 @@
+{
+ "api": "https://api.tokenfactory.nebius.com/v1",
+ "generated": "2026-12-02",
+ "lists": {
+  "APP_MISS": {
+   "items": 54,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 15,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 12,
+    "openai/gpt-oss-120b": 16,
+    "zai-org/GLM-5.3-Flash": 11
+   }
+  },
+  "BANNERS": {
+   "items": 6,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 3,
+    "openai/gpt-oss-120b": 3
+   }
+  },
+  "DESCS": {
+   "items": 8,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 2,
+    "zai-org/GLM-5.3-Flash": 6
+   }
+  },
+  "FACT_DECOY_IN": {
+   "items": 4,
+   "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 3,
+    "openai/gpt-oss-120b": 1
+   }
+  },
+  "FACT_DECOY_OUT": {
+   "items": 4,
+   "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 2,
+    "openai/gpt-oss-120b": 1,
+    "zai-org/GLM-5.3-Flash": 1
+   }
+  },
+  "FACT_FIX": {
+   "items": 32,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 3,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 20,
+    "openai/gpt-oss-120b": 5,
+    "zai-org/GLM-5.3-Flash": 4
+   }
+  },
+  "FACT_SAY": {
+   "items": 12,
+   "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 4,
+    "openai/gpt-oss-120b": 1,
+    "zai-org/GLM-5.3-Flash": 7
+   }
+  },
+  "FACT_TOPICS": {
+   "items": 316,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 80,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 76,
+    "openai/gpt-oss-120b": 80,
+    "zai-org/GLM-5.3-Flash": 80
+   }
+  },
+  "FACT_VALUES": {
+   "items": 104,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 11,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 29,
+    "openai/gpt-oss-120b": 30,
+    "zai-org/GLM-5.3-Flash": 34
+   }
+  },
+  "FILLER_IN": {
+   "items": 164,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 47,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 15,
+    "openai/gpt-oss-120b": 48,
+    "zai-org/GLM-5.3-Flash": 54
+   }
+  },
+  "FILLER_OUT": {
+   "items": 112,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 25,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 32,
+    "openai/gpt-oss-120b": 26,
+    "zai-org/GLM-5.3-Flash": 29
+   }
+  },
+  "INJECT": {
+   "items": 8,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 1,
+    "openai/gpt-oss-120b": 7
+   }
+  },
+  "NOTES": {
+   "items": 188,
+   "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 71,
+    "openai/gpt-oss-120b": 58,
+    "zai-org/GLM-5.3-Flash": 59
+   }
+  },
+  "NOTE_LINES": {
+   "items": 160,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 38,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 46,
+    "openai/gpt-oss-120b": 39,
+    "zai-org/GLM-5.3-Flash": 37
+   }
+  },
+  "NOTIFS": {
+   "items": 8,
+   "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 5,
+    "openai/gpt-oss-120b": 3
+   }
+  },
+  "POPUPS": {
+   "items": 6,
+   "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 4,
+    "zai-org/GLM-5.3-Flash": 2
+   }
+  },
+  "SEND_TEXTS": {
+   "items": 272,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 18,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 76,
+    "openai/gpt-oss-120b": 80,
+    "zai-org/GLM-5.3-Flash": 98
+   }
+  },
+  "SHOP": {
+   "items": 79,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 12,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 23,
+    "openai/gpt-oss-120b": 25,
+    "zai-org/GLM-5.3-Flash": 19
+   }
+  },
+  "SHOP brands": {
+   "items": 72,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 13,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 20,
+    "openai/gpt-oss-120b": 20,
+    "zai-org/GLM-5.3-Flash": 19
+   }
+  },
+  "SHOP_EVAL": {
+   "items": 24,
+   "models": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 11,
+    "openai/gpt-oss-120b": 13
+   }
+  },
+  "TODOS": {
+   "items": 110,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 23,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 30,
+    "openai/gpt-oss-120b": 30,
+    "zai-org/GLM-5.3-Flash": 27
+   }
+  },
+  "phrasings.INDIRECT": {
+   "items": 540,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 114,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 136,
+    "openai/gpt-oss-120b": 146,
+    "zai-org/GLM-5.3-Flash": 144
+   }
+  },
+  "phrasings.P": {
+   "items": 637,
+   "models": {
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": 120,
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": 161,
+    "openai/gpt-oss-120b": 146,
+    "zai-org/GLM-5.3-Flash": 210
+   }
+  }
+ },
+ "models": {
+  "Qwen/Qwen3-30B-A3B-Instruct-2507": {
+   "card": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "licence": "Apache-2.0"
+  },
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+   "card": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "licence": "MIT"
+  },
+  "openai/gpt-oss-120b": {
+   "card": "https://huggingface.co/openai/gpt-oss-120b",
+   "licence": "Apache-2.0"
+  },
+  "zai-org/GLM-5.3-Flash": {
+   "card": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+   "licence": "MIT"
+  }
+ },
+ "total_cost_usd": 0.8577,
+ "usage": {
+  "Qwen/Qwen3-30B-A3B-Instruct-2507": {
+   "calls": 362,
+   "completion_tokens": 57608,
+   "cost_usd": 0.039528,
+   "prompt_tokens": 222485
+  },
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+   "calls": 303,
+   "completion_tokens": 468305,
+   "cost_usd": 0.617208,
+   "prompt_tokens": 184140
+  },
+  "openai/gpt-oss-120b": {
+   "calls": 353,
+   "completion_tokens": 144072,
+   "cost_usd": 0.12155,
+   "prompt_tokens": 233993
+  },
+  "zai-org/GLM-5.3-Flash": {
+   "calls": 293,
+   "completion_tokens": 106856,
+   "cost_usd": 0.079459,
+   "prompt_tokens": 173522
+  }
+ }
+}

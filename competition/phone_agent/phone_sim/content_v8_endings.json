@@ -1,0 +1,2938 @@
+{
+ "lists": {
+  "P21.contact_has_q": {
+   "train": [
+    {
+     "t": "Is {n} in my contacts?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do I have {n} saved?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check if {n} is stored in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you see whether {n} is listed?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is there an entry for {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find out if {n} appears in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do I already have {n} as a contact?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {n} already saved on my phone?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me if {n} exists in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Look up {n} in my contact list.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {n} among my saved contacts?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Search contacts for {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Does my phone contain {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {n} stored as a contact?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you verify if {n} is in contacts?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is there a contact named {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do I have a contact called {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check whether {n} is in my contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {n} in my address book?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find out if {n} is saved.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {n} present in contacts list?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do you know if {n} is saved?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {n} in my phone contacts?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Search for {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is {n} already in the address book?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Do I have a contact for {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check my contacts for {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Is there a phone entry for {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you confirm {n} is in contacts?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Look for {n} in my saved numbers.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Let me know if {n} shows up in contacts.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Could you see if {n} is one of my contacts?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Does {n} have an entry in my contacts?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Has {n} been added to my contacts?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Look through my contacts and tell me if {n} is there.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Could {n} be saved in my phone?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Want to know whether {n} is saved.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I need to know if {n} is saved on this phone.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Go to my contacts and see if {n} is listed.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Have I got {n} saved anywhere in contacts?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Would you check whether {n} is saved?",
+     "by": "deepseek"
+    },
+    {
+     "t": "I am wondering if {n} is saved in my phone.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I want to know if {n} is saved in contacts.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Hey assistant, could {n} be in my contacts?",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.contact_has_done": {
+   "train": [
+    {
+     "t": "{n} is saved in the contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I see {n} in your contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} is already stored as a contact.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Found {n} in the contacts list.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your contacts include {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Yes, {n} is in your contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} appears in your contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The name {n} is saved in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Contact list contains {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is a contact named {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Looks like {n} is in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} shows up in your contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "You have {n} saved as a contact.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} is present in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Contact {n} is available.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your contacts have {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I located {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Found a contact: {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The contact {n} exists.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Yes, {n} is in the contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is a contact for {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your address book includes {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Contact entry {n} is present.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I can see {n} in contacts.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Checked contacts: {n} is there.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Got it, {n} is a saved contact.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Contacts show {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Sure enough, {n} is listed.",
+     "by": "deepseek"
+    },
+    {
+     "t": "You saved {n} before.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I spotted {n} in the contact list.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Contact search shows {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scrolled and saw {n} saved.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Result: {n} exists in contacts.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scanned your contacts and {n} is definitely saved.",
+     "by": "deepseek"
+    },
+    {
+     "t": "It turns out {n} was already in the contacts.",
+     "by": "deepseek"
+    },
+    {
+     "t": "After going through contacts, {n} is there.",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.contact_show_q": {
+   "train": [
+    {
+     "t": "Scroll down in Contacts until {n} appears",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find {n} by scrolling the Contacts list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you scroll the Contacts until you see {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me {n} in the Contacts by scrolling down",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please scroll the Contacts list to locate {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll through Contacts until {n} shows up",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Search for {n} by scrolling in Contacts",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Move down the Contacts list to reveal {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Navigate the Contacts until {n} is visible",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Contacts view until you spot {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find {n} by moving down the Contacts list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Help me scroll Contacts until {n} appears on screen",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll down the Contacts until the name {n} shows",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please scroll Contacts until you find {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Slide the Contacts list down to display {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll Contacts until {n} becomes visible",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show {n} in Contacts by scrolling down the list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Go down the Contacts list until {n} is on screen",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Contacts screen until {n} appears",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Locate {n} by scrolling through Contacts",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Contacts list to bring {n} into view",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find {n} by scrolling down in the Contacts app",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you scroll Contacts until {n} is shown",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll Contacts down until you see {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Navigate down the Contacts list to find {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me where {n} is by scrolling Contacts",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Contacts list until you encounter {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Bring {n} into view by scrolling the Contacts list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Move down in Contacts until {n} appears",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Contacts down to locate the entry {n}",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Scroll Contacts down to where {n} is listed",
+     "by": "deepseek"
+    },
+    {
+     "t": "Keep scrolling Contacts till you reach {n}",
+     "by": "deepseek"
+    },
+    {
+     "t": "I need to see {n} in Contacts, so scroll down",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scroll down and stop when {n} is listed",
+     "by": "deepseek"
+    },
+    {
+     "t": "Can you move down Contacts to show {n}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Please keep scrolling Contacts to reach {n}",
+     "by": "deepseek"
+    },
+    {
+     "t": "I want {n} shown, so scroll the Contacts list",
+     "by": "deepseek"
+    },
+    {
+     "t": "Move through Contacts until {n} is listed",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scroll the list in Contacts till {n} comes up",
+     "by": "deepseek"
+    },
+    {
+     "t": "Go down Contacts and stop at {n}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scroll Contacts down so that {n} is displayed",
+     "by": "deepseek"
+    },
+    {
+     "t": "Keep moving down Contacts until {n} is reached",
+     "by": "deepseek"
+    },
+    {
+     "t": "Work your way down Contacts to {n}",
+     "by": "deepseek"
+    },
+    {
+     "t": "I'd like to spot {n} in the Contacts list, so keep scrolling",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.contact_show_done": {
+   "train": [
+    {
+     "t": "Here is {n} on the screen.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} appears at the top of the list.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I see {n} in the contacts now.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} is shown in the view.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The contact {n} is displayed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Found {n} in the contacts list.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} shows up right here.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} is visible now.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Displayed: {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Now viewing {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Contact {n} is on screen.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Here appears {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} is currently displayed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scrolling landed on {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Got {n} in view.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} is listed here.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Look, {n} is on the screen.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Seeing {n} now.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your contact {n} is visible.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Spotting {n} in the list.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} is right here.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Showing {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Now {n} is shown.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is {n} on the screen.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "The contact card for {n} just came up.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{n} popped up after the scroll.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The list settled on {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{n} moved into view.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scrolled right to {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The scroll stopped at {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "That scroll brought up {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{n} is what the list landed on.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The list now shows {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{n} came up on the contacts screen.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Your scroll revealed {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{n} is on the contacts view now.",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.contact_missing": {
+   "train": [
+    {
+     "t": "No {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I didn't see {n} in the contacts list.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is no {n} among your contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your contacts do not contain {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} was not found in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can't locate {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No entry for {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The contacts list has no {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I searched but found no {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No matching contact for {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Contacts do not include {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Unable to find {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{n} does not appear in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No record of {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't locate {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No {n} appears in your contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is no contact called {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No {n} showing up in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The name {n} is not in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No {n} listed among contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I see no {n} in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No {n} present in contacts.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your contacts contain no {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Search returned no {n} in contacts.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Scrolled all the way and found no {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Looked through every contact; no {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Went through the full list, no {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Not a single contact matches {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Entire list checked, {n} not there.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{n} never came up while scrolling contacts.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Reached the deepest part of Contacts, but {n} isn't saved there.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I hit the bottom of Contacts without spotting {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The whole Contacts roster was checked, and {n} isn't on it.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Sifted through the entire contacts list; {n} never surfaced.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Not one saved contact goes by {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "After the entire list, {n} still isn't anywhere in Contacts.",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.thread_last_q": {
+   "train": [
+    {
+     "t": "What does the latest message from {n} say?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me the newest text from {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the content of {n}'s last message.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the most recent message from {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you read the latest chat from {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What was {n}'s last text?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read the newest message sent by {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the text of {n}'s latest message.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What does {n} just wrote in Messages?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show the most recent message from {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me what's in {n}'s latest message.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the last thing {n} messaged me?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read the last message from {n} for me.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you tell me {n}'s latest message?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What did {n} say in the newest text?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me the content of {n}'s most recent message.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the text of the latest message from {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the latest message from {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read the most recent message that {n} sent.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What is the newest message from {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me what {n} just sent.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's in the latest text from {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you show me {n}'s most recent message?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What does the last chat from {n} contain?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read the most recent text from {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What did {n} write in the latest message?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show the newest text from {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the content of the last message from {n}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the newest text from {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What is the last thing {n} wrote?",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Could you check the last message {n} sent me?",
+     "by": "deepseek"
+    },
+    {
+     "t": "I need to see what {n} most recently texted.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Let me know what {n} last wrote to me.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Open Messages and read me {n}'s latest text.",
+     "by": "deepseek"
+    },
+    {
+     "t": "What did {n} send me most recently?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Check the messages and tell me the last one from {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I want to know the latest thing {n} texted.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Go to Messages and show me what {n} last sent.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Please read out {n}'s latest message to me.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Check my chat with {n} and tell me their last message.",
+     "by": "deepseek"
+    },
+    {
+     "t": "What did I get from {n} most recently?",
+     "by": "deepseek"
+    },
+    {
+     "t": "See what {n} texted last and tell me.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Take a look at {n}'s newest message.",
+     "by": "deepseek"
+    },
+    {
+     "t": "What is the latest text {n} sent my way?",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.thread_last_done": {
+   "train": [
+    {
+     "t": "Here's the latest from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "You received a note from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Message update from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Just saw a reply from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Incoming message from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Fresh SMS from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read the last line from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your contact {n} wrote: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Notification from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check this from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Recent chat entry from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Got a ping from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Latest note from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "New text alert from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Message received from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your inbox shows {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Just got a message by {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Update from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Unread from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Seen a new line from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "New incoming from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Message preview from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Chat snippet from {n}: {m}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Latest reply from {n}: {m}",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Text just came in from {n}: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "The newest thing {n} sent: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Newest chat message is by {n}: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Just read this by {n}: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Found a recent text by {n}: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Latest thing {n} sent: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Most recent sender is {n}: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "I read the top chat as {n}: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "One text sits at the top from {n}: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Top of the list is {n}: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Last chat line belongs to {n}: {m}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Says {n} in the last text: {m}",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.thread_show_q": {
+   "train": [
+    {
+     "t": "Scroll through Messages until I see the chat with {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find the conversation with {n} in Messages by scrolling",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please scroll the message list to show {n}'s thread",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you scroll Messages so {n}'s chat appears on screen",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me the Messages conversation with {n} by scrolling",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the messages list until {n} shows up",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Bring the {n} chat into view in the Messages app",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Navigate in Messages to the {n} conversation by scrolling",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Move down the Messages list until the {n} thread is visible",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll up or down in Messages to locate {n}'s conversation",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find {n}'s message thread in Messages by scrolling the list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please bring the {n} chat into view in Messages",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll Messages until the conversation with {n} is on screen",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show the {n} conversation in Messages by scrolling",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Locate the {n} chat in the Messages app by scrolling",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you scroll until the {n} thread appears in Messages",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the conversation list in Messages to {n}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Bring the {n} messages into view by scrolling",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find the {n} chat in Messages by moving the list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Messages list to reveal {n}'s conversation",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Navigate to {n}'s thread in Messages by scrolling",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll down in Messages until I see {n}'s chat",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please scroll up in Messages to locate the {n} conversation",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show {n}'s conversation in the Messages list by scrolling",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Move the Messages view until {n}'s chat is visible",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Messages screen to bring {n}'s thread into view",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find the chat with {n} by scrolling through Messages",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the list of messages until {n} appears",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you scroll the Messages app to the {n} conversation",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Bring {n}'s message thread into view by scrolling",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Please scroll down Messages so I can see the conversation with {n}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scroll through your chats in Messages and stop at {n}",
+     "by": "deepseek"
+    },
+    {
+     "t": "In Messages, scroll the conversations until {n} is visible",
+     "by": "deepseek"
+    },
+    {
+     "t": "Could you scroll the Messages list down to the chat with {n}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Please move the Messages list so the {n} chat is on screen",
+     "by": "deepseek"
+    },
+    {
+     "t": "Can you bring up the {n} thread by scrolling the message list",
+     "by": "deepseek"
+    },
+    {
+     "t": "Keep scrolling the Messages chats until {n} shows on screen",
+     "by": "deepseek"
+    },
+    {
+     "t": "Hop down the Messages list until you can see {n}'s chat",
+     "by": "deepseek"
+    },
+    {
+     "t": "I need to see the {n} conversation, so scroll Messages to it",
+     "by": "deepseek"
+    },
+    {
+     "t": "Move through the message threads in Messages until {n} is shown",
+     "by": "deepseek"
+    },
+    {
+     "t": "Could you move the list in Messages so {n}'s conversation shows",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scroll along the Messages threads to get to {n}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Keep moving the Messages list down till the {n} chat is there",
+     "by": "deepseek"
+    },
+    {
+     "t": "Let me see the {n} thread, so scroll to it in Messages",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.thread_show_done": {
+   "train": [
+    {
+     "t": "Showing chat {n} now.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Conversation {n} is on screen.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Here is message thread {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Chat {n} displayed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Opened messages for {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Now viewing {n} discussion.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Screen shows chat {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Conversation {n} loaded.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Viewing {n} messages.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Chat window {n} is up.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Displayed thread {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The {n} chat is ready.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "You are looking at {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Message list {n} opened.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Chat {n} appears.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your {n} conversation is visible.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Now on {n} conversation.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Thread {n} is displayed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Showing {n} messages.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Conversation {n} shown.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Chat {n} ready.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The {n} thread is on screen.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Displayed {n} chat.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Now viewing {n}.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Opened up {n} thread.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Opened the {n} thread.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Brought up {n} conversation.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{n} messages are now on screen.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Showing the {n} conversation.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scrolled to {n} messages.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{n} messages brought up.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Switched to {n} chat.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{n} messages now in view.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scrolled to your chat with {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The conversation with {n} is up now.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Your thread with {n} is open.",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.thread_missing": {
+   "train": [
+    {
+     "t": "There is no conversation with {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No messages exist for {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There are no messages from {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No conversation with {n} appears in your inbox.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your messages list does not contain {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No thread found for {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I didn't spot any dialogue with {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No record of a conversation with {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your chat history has no {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is no entry for {n} in Messages.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I found no talk with {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No conversation with {n} shows up.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No dialogue with {n} is present.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I see no messages containing {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No chat with {n} is available.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't locate a conversation with {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No thread with {n} exists.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No messages from {n} are listed.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No contact named {n} has a conversation.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is no chat history for {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I found no conversation involving {n}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No messages involving {n} were found.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is no entry for {n} in your chat list.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No correspondence with {n} appears here.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Scrolling to the end, no thread for {n} turned up.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I reached the bottom of the list without seeing {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Going through everything, {n} never came up.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The full list has no mention of {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Your message list finishes with no sign of {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "After the entire list, {n} is not there.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I scrolled all the way and found no messages from {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The end of the list arrived with no conversation for {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "No chats listed for {n} here.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The list ended without any chat involving {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Not a single message thread mentions {n}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Not one thread involved {n} that I could see.",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.note_q": {
+   "train": [
+    {
+     "t": "What does the note titled {t} contain?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you read the contents of my {t} note?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me what's written in the note called {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the text inside the {t} note.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's inside the note named {t}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read out the note {t} for me.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the details of the {t} note.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's written in my {t} note?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Open the note {t} and tell me its text.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What does the {t} note say?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you display the content of the {t} note?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What is the content of the note titled {t}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me the text in the note {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the words in my {t} note.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read the whole {t} note for me.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the full text of the {t} note?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Open {t} in Notes and tell me what's there.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What does the {t} entry contain?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the full contents of the {t} note.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read out the text from the {t} note.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What can you see in the note {t}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me everything written in {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What does my {t} note say?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show the contents of the note titled {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read the note labelled {t} for me.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What is inside the note called {t}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Open the {t} note and read it.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What text is stored in {t}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read the text of my {t} note.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What does the note {t} hold?",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "I need to know what the {t} note says.",
+     "by": "deepseek"
+    },
+    {
+     "t": "What have I written under {t}?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Pull up my {t} note and show the text.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Could you tell me what {t} says?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Let me see the contents of {t} in Notes.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Look at the {t} note and tell me what it says.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I'd like to know what my {t} note contains.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Go to my {t} note and read out what's there.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Any chance you could read {t} to me?",
+     "by": "deepseek"
+    },
+    {
+     "t": "I want to see the words in {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Mind reading my {t} note aloud?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Check what {t} says in Notes.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Let me hear the {t} note.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I forgot what {t} says, can you check?",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.note_done": {
+   "train": [
+    {
+     "t": "Here's the note {t}: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Reading {t} for you: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Content of {t} is: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note {t} reads: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Note {t} contains: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "From {t}, the text is: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The entry {t} reads: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Look at {t}: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Showing {t}: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The reminder {t} says: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Text of {t}: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Info from {t}: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Note called {t} says: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your {t} note reads: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The note {t} includes: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Read {t}: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Displayed {t} content: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The saved note {t} says: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Item {t} contains: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Result from {t}: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The text under {t} is: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Note titled {t} reads: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What {t} says: {b}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The content for {t} is: {b}",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Here is what {t} has: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Found in {t}: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "The words in {t}: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Writing in {t}: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "{t} is written as: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Stored in {t}: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "{t} holds the words: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Saved under {t}: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "You wrote this in {t}: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "There is a note {t} that says: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "As written in {t}: {b}",
+     "by": "deepseek"
+    },
+    {
+     "t": "{t} comes up with: {b}",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.note_show_q": {
+   "train": [
+    {
+     "t": "Scroll down in Notes until the note titled {t} appears on screen",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find the note called {t} by scrolling the Notes list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you scroll the Notes app until you see the note {t}?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please scroll the Notes list to bring {t} into view",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me the note {t} by scrolling down in Notes",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Notes list until {t} shows up on the screen",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Move down in Notes until the note {t} is visible",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Locate the note {t} by scrolling in the Notes app",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Notes view until you spot the title {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Bring the note {t} into view by scrolling the Notes list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll down in Notes until the entry {t} appears",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find {t} in Notes by scrolling the list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Notes screen until {t} is displayed",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you scroll Notes until the note named {t} is on screen?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show the note {t} by scrolling through the Notes list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Notes app until the title {t} is visible",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Get to the note {t} by scrolling down in Notes",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll down the Notes list to reveal the note {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find the entry {t} by scrolling through Notes",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Please scroll the Notes app until {t} appears on screen",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Navigate down in Notes until you see {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the list of notes until {t} shows up",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Bring {t} into view by scrolling the Notes list",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll Notes until the note titled {t} is visible",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll down the Notes screen until you find {t}",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Search for {t} by scrolling in the Notes app",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Notes list until the title {t} appears",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find {t} in the Notes list by scrolling down",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll until the note {t} is on the screen in Notes",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Scroll the Notes view to show the note {t}",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "In Notes, keep scrolling down till the note {t} comes into view",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scroll through Notes and stop when you reach the note {t}",
+     "by": "deepseek"
+    },
+    {
+     "t": "When you scroll to {t} in Notes, stop there so I can see it",
+     "by": "deepseek"
+    },
+    {
+     "t": "Looking for {t}, so scroll Notes down until it appears",
+     "by": "deepseek"
+    },
+    {
+     "t": "I want to see {t}, so scroll down in Notes to it",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scroll down in the list of notes and stop at {t}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Keep scrolling in Notes till the title {t} shows on screen",
+     "by": "deepseek"
+    },
+    {
+     "t": "Keep going down in Notes and stop once {t} is on screen",
+     "by": "deepseek"
+    },
+    {
+     "t": "Go down the Notes list and halt when the note {t} is visible",
+     "by": "deepseek"
+    },
+    {
+     "t": "Could you scroll through Notes and pause at the note {t}?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Work your way down Notes until {t} appears",
+     "by": "deepseek"
+    },
+    {
+     "t": "Move through the Notes list until you reach {t}",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scroll through my notes and stop where {t} shows",
+     "by": "deepseek"
+    },
+    {
+     "t": "Take the Notes list down to {t} so I can see it",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.note_show_done": {
+   "train": [
+    {
+     "t": "Here is the note {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Now displaying {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The note {t} is on screen.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Showing {t} for you.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note {t} appears here.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Opened note {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The screen shows {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Note {t} is visible now.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Look at {t} right here.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Presenting {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check out {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The content of {t} is shown.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Viewing {t} now.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Here is {t} on the page.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Now you see {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The app shows {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your screen shows {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Displayed {t} for you.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The note {t} appears.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check {t} here.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your view now has {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The current note is {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Look, it's {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Showing {t} as requested.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "I scrolled to {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{t} is right there now.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Found and scrolled to {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The list stopped on {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Brought up {t} by scrolling.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scrolled until {t} came up.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{t} should be right in front of you.",
+     "by": "deepseek"
+    },
+    {
+     "t": "That scrolling landed on {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I have {t} up on the screen.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Got the list to show {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scrolling brought {t} into view.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{t} came up after the scroll.",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P21.note_missing": {
+   "train": [
+    {
+     "t": "There is no note called {t} in your list.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No note with the name {t} exists.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your notes do not contain {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I searched all notes and didn't see {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The title {t} is not present in your notes.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No entry named {t} was found among your notes.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I didn't locate a note named {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is no record of a note called {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your note collection has no {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I could not spot a note titled {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is no {t} note saved.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No matching note titled {t} was detected.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The notes list doesn't include {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I didn't find any note named {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There isn't a note called {t} stored.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No note named {t} appears in your notes.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I searched but found no {t} note.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your notes have no entry called {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I couldn't locate a note titled {t}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No note titled {t} shows up.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I didn't see a note named {t} anywhere.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "There is no {t} among your notes.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "No note with that title {t} exists.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "I found no entry named {t}.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "After going through the full list, no {t} note is there.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Scrolling to the end turned up no note called {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The whole notes list was checked and {t} was not in it.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Not a single note in the list is called {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Checking every note gave no result for {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Searching the entire notes list left no sign of {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The name {t} does not match any note in your list.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I reached the bottom of the notes list without finding {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The full notes list has no note titled {t}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "A note titled {t} isn't anywhere in the list.",
+     "by": "deepseek"
+    },
+    {
+     "t": "You don't have a note named {t} at all.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Going through all your notes showed no {t}.",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P22.price_q": {
+   "train": [
+    {
+     "t": "How much does {P} cost in the Shop app?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the price of {P} in Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you tell me the cost of {P} on Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show me the price for {P} in the Shop app.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "How much is {P} listed for in Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the current price of {P} in the Shop app?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the cost of {P} on the Shop app.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "How much does {P} sell for in Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the price tag on {P} in the Shop app?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give me the price of {P} from Shop.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check the cost of {P} in the Shop app.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the current cost of {P} on Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "How much will {P} cost me in the Shop app?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What does {P} cost in Shop right now?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Show the price of {P} in the Shop app.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What is the price of {P} listed in Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the current price of {P} on the Shop app.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "How much does {P} go for in Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What price does {P} have in the Shop app?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Can you give me the price of {P} in Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the listed cost of {P} on the Shop app?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "How much is {P} priced at in Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What does the Shop app say for {P}'s price?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Find the cost of {P} on Shop for me.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Give the price of {P} from the Shop app.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "How much does {P} show as price in Shop?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What's the amount you'd pay for {P} in the Shop app?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Tell me the listed price of {P} on Shop.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "What price is shown for {P} in the Shop app?",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "How much does {P} cost according to Shop?",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "Mind looking up what {P} costs on Shop?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Price check on {P} in Shop, please.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Hey, what's {P} selling for on Shop?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Any idea what {P} costs in Shop?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Please find what {P} costs on the Shop app.",
+     "by": "deepseek"
+    },
+    {
+     "t": "What are they charging for {P} in Shop?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Could you check what {P} is priced at in the Shop app?",
+     "by": "deepseek"
+    },
+    {
+     "t": "I want to know how much {P} is on Shop.",
+     "by": "deepseek"
+    },
+    {
+     "t": "What would {P} set me back in Shop?",
+     "by": "deepseek"
+    },
+    {
+     "t": "What's {P} going for on Shop right now?",
+     "by": "deepseek"
+    },
+    {
+     "t": "I'd like to know what {P} costs on the Shop app.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Any chance you could find {P}'s price on Shop?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Mind telling me what {P} runs for on Shop?",
+     "by": "deepseek"
+    },
+    {
+     "t": "Looking to find out what {P} costs in Shop?",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P22.price_done": {
+   "train": [
+    {
+     "t": "{P} costs {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Current price: {v} for {P}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{P} is listed at {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "It shows {v} for {P}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Found {P} at {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The cost of {P} is {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{P} price: {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Looking up {P}, it's {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Shop lists {P} for {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Got {P} for {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Price tag on {P} reads {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{P} sells for {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Rate for {P}: {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Your search shows {P} at {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The listed cost of {P} equals {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Check: {P} = {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Found {v} as the price of {P}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The current deal for {P} is {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Price point for {P} is {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "{P} shows a price of {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "It says {v} for {P}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Result: {P} costs {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "The shop shows {P} for {v}.",
+     "by": "gpt-oss"
+    },
+    {
+     "t": "Looked up {P}, price is {v}.",
+     "by": "gpt-oss"
+    }
+   ],
+   "eval": [
+    {
+     "t": "For {P} you'd pay {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Search result gives {v} for {P}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "On the results page, {P} is {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The sticker on {P} says {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Buying {P} means paying {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "As per the listing, {P} is {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "{P} currently runs {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "One result has {P} priced {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Shop search returns {P} with {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "According to the results, {P} goes for {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The price shown next to {P} is {v}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "That would be {v} for {P}.",
+     "by": "deepseek"
+    }
+   ]
+  },
+  "P22.about_done": {
+   "train": [
+    {
+     "t": "Looks like {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "The top listing says {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Answer: {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Here's what it says: {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "The description reads that {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Turns out {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Short version: {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Quick answer, {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "In short, {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "The blurb there mentions that {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Found it: {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "The summary states {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Roughly speaking, {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Simple answer: {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "The text describes it like this: {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Well, {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "The search summary says {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Apparently {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "What I got says {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "Best answer: {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "The listed description says {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "To sum it up, {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "The intro line says {x} is {w}.",
+     "by": "glm"
+    },
+    {
+     "t": "It reads that {x} is {w}.",
+     "by": "glm"
+    }
+   ],
+   "eval": [
+    {
+     "t": "My read on this: {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The captured text notes {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "What came up: {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "My guess from the text is {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "According to this, {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "This bit says {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "By the looks of it, {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "Going by this text, {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "This tells me {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "The words on screen say {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "I can see here that {x} is {w}.",
+     "by": "deepseek"
+    },
+    {
+     "t": "From what is shown, {x} is {w}.",
+     "by": "deepseek"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "version": "v8-endings",
+  "log": "llm_logs/v8-endings-gen.jsonl",
+  "train_writers": [
+   "openai/gpt-oss-120b",
+   "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "zai-org/GLM-5.3-Flash"
+  ],
+  "eval_writer": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+ }
+}

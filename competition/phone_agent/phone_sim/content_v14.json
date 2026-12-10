@@ -1,0 +1,3893 @@
+{
+"lists": {
+"P14.apps_list": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Show me every app installed on this phone."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Could you list all the apps on this phone, please?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I need a list of the apps that are on here."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "What apps have I got installed on this phone?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Can you pull up all the apps on this phone for me?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Give me the full list of apps on this phone."
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "Could you show me a list of all the apps on this phone?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "What apps do I have installed, please?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Give me the installed apps list."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "I need to see every app that's on my device."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Tell me which applications are currently on the phone."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Show the full app inventory, thanks."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "List all the apps that are installed here."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "What apps are installed on this device?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Can you tell me what apps I've got on here?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "I'd like to see a list of all the apps currently on this phone."
+}
+]
+},
+"P14.apps_list_done": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Apps on this phone: {apps}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Here is the list of installed apps: {apps}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I found these apps installed: {apps}."
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "You have {apps} installed on this phone."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "These apps are on your phone: {apps}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I found {apps} on your phone."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The apps currently installed are {apps}."
+}
+]
+},
+"P14.msg_send_unnamed": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Text her: {m}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Send him a message saying: {m}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Could you text them {m}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Message her this: {m}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Let him know that {ml}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Can you send a text to them saying {m}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Tell her that {ml}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Drop him a quick text: {m}"
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Send a message to her: {m}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Could you text him that {ml}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Send a message to them saying {m}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Can you let her know that {ml}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Text him: {m}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Let them know that {ml}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Could you send a text to him that {ml}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Text them: {m}"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Text her that {ml}"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Message him: {m}"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Send them a quick text, please. Just say that {ml}"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Could you text her for me? The message is: {m}"
+}
+]
+},
+"P14.msg_who": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Who would you like me to send that text to?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Which person should receive this message?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Who should get the text you just asked me to send?"
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Who should the message go to?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Who would you like me to send it to?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Who is this text for?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Who should I send that to?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Who do you want to receive it?"
+}
+]
+},
+"P14.notif_count": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "How many notifications are waiting on my phone right now?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Please tell me the number of notifications currently waiting on this phone."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I need to know how many notifications are waiting on my phone at the moment."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Can you check how many notifications are waiting on my phone right now?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Just wondering how many notifications are sitting there waiting on my phone."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Tell me the count of notifications waiting on the phone right now."
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "How many notifications are waiting right now?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Could you check how many notifications I've got waiting?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Count up my notifications for me please."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Any idea how many notifications are sitting on my phone at the moment?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Have a quick look and tell me how many notifications there are."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I need to know how many notifications are pending before I open anything."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Quick check please, how many notifications am I sitting on?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "What's my notification count at the moment?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Give me a tally of the notifications I've got waiting."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "How many alerts have piled up on here so far?"
+}
+]
+},
+"P14.notif_count_done": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I counted {v} notifications waiting for you in the shade."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "There are {v} notifications in the shade now."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The notification shade holds {v} waiting notifications for you."
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "I found {v} notifications waiting in the shade."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{v} notifications are waiting for you in the shade."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Opened the shade and found {v} notifications waiting."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Inside the shade there are {v} notifications waiting."
+}
+]
+},
+"P14.notif_latest": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Which app is the notification at the top of my shade from?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Tell me what app sent the newest notification."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Can you check which app the top notification belongs to?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I need to know the app behind the latest notification."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Top notification in the shade, which app is that from?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Please tell me the app that sent the notification sitting at the top."
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "What app posted the latest notification at the top?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Could you tell me which app the newest notification is from?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Show me the source app for the topmost notification, please."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "I need to know which app sent the most recent alert in the shade."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Find out the app behind the highest notification."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Which app did the latest notification come from?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Tell me the app that generated the top notification."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "What's the name of the app that sent the newest alert at the top?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Which app triggered the notification right at the top of the shade?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Can you tell me which app sent the very latest notification?"
+}
+]
+},
+"P14.notif_latest_done": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The newest notification, at the top of the shade, is from {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I opened the shade; the top notification is from {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "At the top of the opened shade sits the newest notification, from {a}."
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I've opened the notification shade and the newest one at the top is from {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The notification at the top is from {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Done, the shade is open and {a} has the newest notification."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The top notification comes from {a}."
+}
+]
+},
+"P14.notif_none_done": {
+"all": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I opened the notification shade and there are no notifications waiting for you."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I checked the shade for you and none of your apps have sent anything."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The notification shade shows no alerts at all right now."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I pulled down the notification shade and found no notifications there."
+}
+]
+},
+"P14.notif_one_done": {
+"all": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "There is 1 notification waiting."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "You have 1 pending notification."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "You currently have 1 notification."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "There is 1 notification awaiting you."
+}
+]
+},
+"P14.screen_app": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Look at my screen and tell me which app is open right now."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Could you check what is on the screen at the moment?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "What app is currently open on my phone?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Please take a look and tell me what is showing on the screen."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I need to know what is on the screen right now."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Tell me what is open on my display."
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "What's on my screen right now?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Can you tell me which app I'm looking at?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Which programme is open at the moment?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "What am I seeing on the display?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Can you check what's showing on the screen right now?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Tell me what's visible on the display at this moment."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Look at the screen and let me know which app is active."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "What's currently displayed on the screen please?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Could you see what's on the screen and tell me?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Would you mind seeing what's on my screen right now and letting me know?"
+}
+]
+},
+"P14.screen_app_done": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The app open on your screen is {app}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Your screen is showing {app}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "What you have open on your screen right now is {app}."
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "I can see that {app} is the app currently open on your screen."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "The app open on your screen is {app}, as I can confirm."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{app} is the app that's currently active on your display."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Your screen shows {app} as the app currently in use."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{app} is the app you're currently using, based on what I can see."
+}
+]
+},
+"WEB_BODY.hours": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The {x} branch in {a} stays open until {v}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Up to {v} is how late {x} in {a} remains open."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "For anyone checking, {x} in {a} keeps its doors open until {v}."
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{x} in {a} closes at {v}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{x} in {a} is open until {v}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{x} in {a} closes at {v} that day"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "The {x} branch in {a} remains open until {v} that day."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Until {v} is the closing time for {x} in {a}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{x} in {a} closes its doors at {v}."
+}
+]
+},
+"WEB_BODY.population": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Population of {x} in {a} is {v}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Roughly {v} people live in {x}, {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "{x} in {a} counted {v} inhabitants."
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "The population of the town {x} in {a} is {v}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "In {a}, the town {x} has a population of {v}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{v} people live in the town {x} located in {a}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "The town {x} in {a} is home to {v} residents."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "There are {v} people living in the town {x} in {a}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{v} individuals reside in the town {x} within {a}."
+}
+]
+},
+"WEB_BODY.price": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "At {a}, the {x} costs {v} euros."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The price of the {x} at {a} is {v} euros."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "For the {x}, {a} charges {v} euros."
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{a} sells the {x} for {v} euros"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{a} offers the {x} at {v} euros"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{a} lists the {x} at {v} euros"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "The {x} from {a} is priced at {v} euros."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "A {x} from {a} comes in at {v} euros."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "The {x} available from {a} is {v} euros."
+}
+]
+},
+"WEB_BODY.score": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Final score: {x} {v} {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The scoreline read {x} {v} {a} when the match concluded."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "When the whistle sounded at the end of the match, the board showed {x} {v} {a}."
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "{x} faced {a} in a game that finished {v} on the scoreboard."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Final score: {x} {v} against {a} after ninety minutes of play."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The scoreboard read {v} when {x} and {a} left the field."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "A final tally of {v} was recorded for the fixture between {x} and {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The game between {x} and {a} closed with {v} on the board."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The match between {x} and {a} ended {v} after regular time."
+}
+]
+},
+"WEB_BODY.weather": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Reaching a peak of {v} degrees C was the top temperature for {x} in {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "For {x} in {a}, the day's maximum temperature climbed to {v} degrees Celsius."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "A high of {v} degrees C was measured in {x} in {a}."
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "The highest temperature recorded in {x} in {a} was {v} degrees Celsius."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "According to the report, {x} in {a} reached a high of {v} degrees Celsius."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Weather data shows {x} in {a} peaked at {v} degrees Celsius."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "On that day, {x} in {a} saw a maximum of {v} degrees Celsius."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Meteorological records list {x} in {a} with a top of {v} degrees Celsius."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Observations indicate {x} in {a} hit {v} degrees Celsius as its highest reading."
+}
+]
+},
+"WEB_DONE.hours": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The {x} branch in {a} closes at {v} today."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Today's closing time for the {x} branch in {a} is {v}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I found that {x} in {a} is open until {v} today."
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The {x} branch in {a} closes at {v} today, according to their page."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "According to the page I just checked, {x} in {a} shuts at {v} today."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "It looks like the {x} branch in {a} is open until {v} today."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I found on their page that {x} in {a} closes at {v} today."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Today the {x} branch in {a} stays open until {v}, says their page."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The page I read shows {x} in {a} is open until {v} today."
+}
+]
+},
+"WEB_DONE.population": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "According to what I just read, {x} in {a} has a population of {v}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The web page states that {v} people currently live in {x}, {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I found an up-to-date figure of {v} residents for {x} in {a}."
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "I have found that {v} people live in {x}, which is in {a}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "The number of people living in {x} in {a} is {v}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{v} people currently reside in {x}, located in {a}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "According to the information, {v} people live in {x} within {a}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "{x} in {a} has a current population of {v}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "In {a}, the town of {x} is home to {v} people."
+}
+]
+},
+"WEB_DONE.price": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The {x} at {a} costs {v} euros at the moment."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I found the {x} priced at {v} euros on {a}'s page."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "On {a}'s website, the {x} is listed at {v} euros."
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "The {x} is {v} euros at {a} right now."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Current price for the {x} at {a} is {v} euros."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "You'll pay {v} euros for the {x} from {a} at the moment."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "At {a}, the {x} costs {v} euros currently."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "The cost of the {x} at {a} stands at {v} euros."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Right now, {a} sells the {x} for {v} euros."
+}
+]
+},
+"WEB_DONE.score": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "It ended {v} for {x} against {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Checking the relevant page, {x} and {a} were {v} at the end."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "On the page I read, their last meeting ended with a score of {v} between {x} and {a}."
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The game between {x} and {a} ended {v} when it was played last."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Just checked the web: {x} versus {a} finished {v} most recently."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "According to what I read online, {x} and {a} ended up {v} in their last match."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The score at full time was {v} when {x} last faced {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Their most recent match finished with {x} on {v} against {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Looking at the site, {v} was how it finished last time {x} met {a}."
+}
+]
+},
+"WEB_DONE.weather": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Today's top temperature in {x} in {a} reached {v} degrees C."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "In {x}, {a}, it peaked at {v} degrees Celsius today."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The day's maximum in {x}, {a}, was {v} degrees Celsius."
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Today the highest temperature in {x}, {a}, is {v} degrees Celsius."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The high in {x}, {a}, today is {v} degrees Celsius, according to the page I just read."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "It reached {v} degrees Celsius today in {x}, {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Just checked online: today's top temperature in {x}, {a}, is {v} degrees Celsius."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The web page shows a high of {v} degrees Celsius for {x}, {a}, today."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "In {x}, {a}, today's top temperature is {v} degrees Celsius."
+}
+]
+},
+"WEB_ENT.hours": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Harbor Lane Pharmacy",
+"North Quay",
+"Elmsworth"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Willow Street Library",
+"Brambleton",
+"Fox Hollow"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Sunrise Corner Cafe",
+"Millbrook",
+"Harborview"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Ironbridge Post Office",
+"Cedar Point",
+"Ashford"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Bluebell Swim Centre",
+"Kingsmarsh",
+"Lowfield"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Copper Kettle Cafe",
+"Stonegate",
+"Meadow Rise"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Pinecrest Pharmacy",
+"Redcliff",
+"Oakbourne"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Riverbend Sports Shop",
+"Fairhaven",
+"Thornbury"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Maple Court Library",
+"Westbrook",
+"Glenmoor"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Silver Spoon Bakery",
+"Eastvale",
+"Hollow Creek"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Northgate Post Office",
+"Pinehurst",
+"Brookside"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Clearwater Swim Pool",
+"Marsh End",
+"Highfield"
+]
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Riverside Pharmacy",
+"Old Harbour",
+"Millgate"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Copperfield Library",
+"Easton Rise",
+"Wrenfield"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Bluewater Swimming Pool",
+"Northgate",
+"Southbank"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Central Post Office",
+"Kingsway",
+"Stonebridge"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Harvest Bakery Cafe",
+"Fernhill",
+"Ashcott"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Grange Medical Pharmacy",
+"Westmere",
+"Littleton"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Oakland Branch Library",
+"Torrington",
+"Maple End"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Deepford Swimming Pool",
+"Brookside",
+"Hillcrest"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Market Square Post Office",
+"Elmwood",
+"Calderton"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Rosewood Cafe",
+"Silverdale",
+"Highgate"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Springfield Chemist Shop",
+"Norwood",
+"Fairhaven"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Longmead Library",
+"Birchvale",
+"Crossgate"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Sandpool Leisure Pool",
+"Eastvale",
+"Redmarsh"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Union Street Post Office",
+"Dalehead",
+"Winslow"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Corner Slice Cafe",
+"Greenhollow",
+"Netherby"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Hartley Pharmacy",
+"Lowfield",
+"Bronzetown"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Palmview Swimming Pool",
+"Clayburn",
+"Seaview"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Greenfield Library",
+"Riverside",
+"Hillside"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Sunset Pharmacy",
+"Eastwick",
+"Westmoor"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Pine Street Cafe",
+"Downtown",
+"Northgate"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Maplewood Post Office",
+"Chestnut",
+"Briarwood"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Willow Creek Swimming Pool",
+"Elmridge",
+"Fairview"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Harbor View Bookstore",
+"Marina",
+"Seabreeze"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Cedar Ridge Bakery",
+"West End",
+"Northfield"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Lakeview Dentist Office",
+"Springvale",
+"Westbrook"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Oakmont Grocery",
+"Bridgeway",
+"Hilltop"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Riverside Fitness Center",
+"Northpoint",
+"Southgate"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Willow Creek Hair Salon",
+"Downtown",
+"Eastwick"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Hillside Pet Clinic",
+"Westmoor",
+"Fairview"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Maple Street Laundry",
+"Chestnut",
+"Briarwood"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Sunset Gardens Nursery",
+"Riverside",
+"Hillside"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Northgate Auto Repair",
+"Downtown",
+"Northpoint"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Briarwood Dry Cleaner",
+"Westbrook",
+"Southgate"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Eastwick Electronics",
+"Marina",
+"Seabreeze"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"West End Tailor Shop",
+"Bridgeway",
+"Hilltop"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Willow Creek Library",
+"Westridge",
+"Northgate"
+]
+}
+]
+},
+"WEB_ENT.place": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Newport",
+"Oregon",
+"Wales"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Bristol",
+"Rhode Island",
+"Connecticut"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Richmond",
+"Virginia",
+"British Columbia"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Durham",
+"New Hampshire",
+"Ontario"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Kingston",
+"New York",
+"Tasmania"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Warwick",
+"Rhode Island",
+"Warwickshire"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Plymouth",
+"Massachusetts",
+"Devon"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Salem",
+"Oregon",
+"New Hampshire"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Exeter",
+"California",
+"Devon"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Bangor",
+"Maine",
+"Northern Ireland"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Lancaster",
+"Ohio",
+"Lancashire"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Dover",
+"Delaware",
+"Kent"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Bedford",
+"Virginia",
+"Bedfordshire"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Chelsea",
+"Quebec",
+"Massachusetts"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Derby",
+"Connecticut",
+"Derbyshire"
+]
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Bridgewater",
+"Nova Scotia",
+"South Dakota"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Barnsley",
+"Yorkshire",
+"Ontario"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Tullamore",
+"County Offaly",
+"New Brunswick"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Buxton",
+"Derbyshire",
+"Missouri"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Carmarthen",
+"Dyfed",
+"Washington"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Rochester",
+"Kent",
+"Minnesota"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Limerick",
+"County Limerick",
+"Iowa"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Worcester",
+"Worcestershire",
+"New York"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Maidenhead",
+"Berkshire",
+"Texas"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Dunfermline",
+"Falkirk",
+"Illinois"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Hastings",
+"East Sussex",
+"Nebraska"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Macclesfield",
+"Cheshire",
+"Oregon"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Carrick-on-Shannon",
+"County Leitrim",
+"Alabama"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Bridgwater",
+"Somerset",
+"Georgia"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Taynuilt",
+"Argyll and Bute",
+"Colorado"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Harrow-on-the-Hill",
+"Greater London",
+"Indiana"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Louth",
+"Lincolnshire",
+"Kentucky"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Bury",
+"Greater Manchester",
+"Virginia"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Bromyard",
+"Herefordshire",
+"Michigan"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Llandrindod Wells",
+"Powys",
+"Louisiana"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Harrow",
+"Greater London",
+"Tennessee"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Milton",
+"Ontario",
+"Otago"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Cambridge",
+"Ontario",
+"Waikato"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Wellington",
+"Colorado",
+"Tamil Nadu"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Nelson",
+"British Columbia",
+"Tasman"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Stratford",
+"Taranaki",
+"Connecticut"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Orange",
+"Virginia",
+"New South Wales"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Stirling",
+"Alberta",
+"Scotland"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Beaumont",
+"Alberta",
+"Texas"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Milo",
+"Maine",
+"Alberta"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Listowel",
+"Ontario",
+"County Kerry"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Waterloo",
+"Iowa",
+"Sierra Leone"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Clinton",
+"Connecticut",
+"Mississippi"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Dexter",
+"Maine",
+"Oregon"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Alton",
+"New Hampshire",
+"Utah"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"New Plymouth",
+"Idaho",
+"Taranaki"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Truro",
+"Nova Scotia",
+"Cornwall"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Bath",
+"Maine",
+"New York"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Lisbon",
+"Iowa",
+"North Dakota"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Somerset",
+"Kentucky",
+"New Jersey"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Oxford",
+"Mississippi",
+"Ohio"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Brighton",
+"Tasmania",
+"Michigan"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Clayton",
+"North Carolina",
+"Victoria"
+]
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": [
+"York",
+"North Yorkshire",
+"Pennsylvania"
+]
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": [
+"Albany",
+"Western Australia",
+"New York"
+]
+}
+]
+},
+"WEB_ENT.price": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"single ride bus fare",
+"Cityloop Transit",
+"Metroway Lines"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"evening pottery course",
+"Clayford Studio",
+"Mudlark Workshop"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"hourly bike rental",
+"Wheelpath Depot",
+"Spinridge Rentals"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"weekly parking permit",
+"Dockside Garage",
+"Kingslot Parking"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"streaming music plan",
+"Tunebay Audio",
+"Wavecrest Media"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"daily ski lift pass",
+"Alpine Ridge Resort",
+"Snowfell Lodge"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"beginner swim class",
+"Bluefin Pool",
+"Clearwater Centre"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"monthly storage unit",
+"Boxvale Storage",
+"Stronghold Lockers"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"airport shuttle service",
+"Skyway Shuttles",
+"Transit Link Coaches"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"season theatre ticket",
+"Lantern Playhouse",
+"Old Mill Theatre"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"home internet plan",
+"Fibernest Broadband",
+"Copperline Connect"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"three month language course",
+"Talkbridge Academy",
+"Lingua Point"
+]
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"weekend family ticket",
+"Pine Ridge Events",
+"Sunset Valley Fun"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"monthly fitness pass",
+"Active Life Studio",
+"Peak Performance Gym"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"weekend camping permit",
+"Wilderness Trail Co",
+"High Ridge Outdoors"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"student course enrollment",
+"North Gate Learning",
+"Horizon Education"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"event parking pass",
+"City Center Parking",
+"Downtown Lot Services"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"digital art subscription",
+"Pixel Canvas",
+"ArtWave Studio"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"weekend boat rental",
+"River Side Marina",
+"Lakeview Rentals"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"gym access membership",
+"FitZone Central",
+"PowerFit Club"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"evening theater ticket",
+"Stage Light Theater",
+"Evening Curtain Co"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"monthly library card",
+"City Book Hub",
+"Reading Corner Services"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"weekend hiking guide",
+"Trail Wise Co",
+"Nature Path Guides"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"online course certificate",
+"EduPath Learning",
+"SkillUp Academy"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"event photography package",
+"Snap Focus",
+"Frame Up Studio"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"seasonal garden pass",
+"Green Thumb Gardens",
+"Blooming Fields"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"weekend concert ticket",
+"Sound Stage Events",
+"Live Beat Co"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"monthly tutoring session",
+"Bright Minds Tutoring",
+"LearnFast Coaching"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"annual gym membership",
+"Ironfield Fitness Studio",
+"Summit Body Works"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"airport parking pass",
+"Stayland Car Parks",
+"Runway Side Parking"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"online typing course",
+"Keybridge Training",
+"Swift Fingers Academy"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"weekend car rental",
+"Drive North Rentals",
+"Yellowgate Car Hire"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"season swimming pass",
+"Aquadome Leisure Centre",
+"Riverside Lido Trust"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"standup comedy ticket",
+"The Grin Cellar",
+"Lane Nine Comedy Club"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"monthly yoga membership",
+"Stillpoint Yoga House",
+"Breathe Easy Studio"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"camera gear rental",
+"Lenslab Hire",
+"Bright Frame Rentals"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"cooking evening course",
+"Spice Route Kitchen",
+"The Pantry School"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"museum entry ticket",
+"Halloway Museum",
+"Stonegate Heritage Centre"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"train season pass",
+"Midland Rail Co",
+"Eastern Track Services"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"piano trial lesson",
+"Silver Key Music School",
+"Harbour Sound Studio"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"skip hire service",
+"Rubble Away Ltd",
+"Loadright Haulage"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"conference day pass",
+"Techspark Events",
+"Grand Hall Conferences"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"storage unit rental",
+"Safebox Storage",
+"Longdoor Self Storage"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"ski lift day pass",
+"Whitethorn Ski Centre",
+"Frostline Mountain Resort"
+]
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": [
+"monthly gym pass",
+"Fit Wave Club",
+"Core Pulse Studio"
+]
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": [
+"annual museum membership",
+"Heritage Vault",
+"Chronicle Hall"
+]
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": [
+"day ski rental",
+"Alpine Glide",
+"Frost Peak Outfitters"
+]
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": [
+"online coding course",
+"Pixel Logic Academy",
+"Byte Craft Institute"
+]
+}
+]
+},
+"WEB_ENT.score": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Northmere Rovers",
+"Caldon Wanderers",
+"Bramfield Athletic"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Hartswood Ladies",
+"Willowmere United",
+"Silverbrook City"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Eastvale Titans",
+"Marrowgate Kings",
+"Pineholt Comets"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Ravenhall Swifts",
+"Dunmoor Rangers",
+"Oxmere Wanderers"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Westbrook Mariners",
+"Ashford Rovers",
+"Coldharbour United"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Thornbury Saints",
+"Glassmere Athletic",
+"Redcliff Falcons"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Mossvale Monarchs",
+"Quarrytown Rovers",
+"Havenport United"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Brightmoor Angels",
+"Stonewell City",
+"Fernbrook Rangers"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Kestrel Bay",
+"Ironpeak United",
+"Larkfield Athletic"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Oldbridge Saxons",
+"Highmoor Rovers",
+"Cedarcrest Town"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Norwick Knights",
+"Pebblemoor United",
+"Sundale Athletic"
+]
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": [
+"Cresthill Vipers",
+"Windmere Rovers",
+"Foxhollow City"
+]
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Sunset Valley Strikers",
+"Pine Hollow Pioneers",
+"Meadowbrook Mavericks"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Southern Horizon Tornadoes",
+"Northern Breeze Hawks",
+"Central Valley Eagles"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Evergreen Ridge Club",
+"Pinecrest Pioneers",
+"Maplewood Mules"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Steel Canyon Stalkers",
+"Ironclad Outlaws",
+"Boulder Ridge Bandits"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Lakeside Lancers",
+"Frostline Flyers",
+"Summit Springs Spartans"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Westside Wave Riders",
+"Seabreeze Stormers",
+"Tidepool Tornadoes"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Thunder Ridge Riders",
+"Canyon Creek Comets",
+"High Plains Hounds"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Pine Grove Prowlers",
+"Sagebrush Scorpions",
+"Dustbowl Devils"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Crimson Peaks Club",
+"Golden Gate Gliders",
+"Iron River Invaders"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Blackwater Bats",
+"Silver Stream Strikers",
+"Mist Hollow Mavericks"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Rocky Hollow Riders",
+"Cedar Creek Champions",
+"Willow Branch Warriors"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"High Noon Hounds",
+"Midnight Mules",
+"Dawnbreaker Darters"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Frostbite Falls Flyers",
+"Ironclad Invaders",
+"Thunder Ridge Riders"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Sunset Striders",
+"Coastal Crushers",
+"Pine Ridge Pioneers"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Harbor Whales FC",
+"Riverside Rovers FC",
+"Maple United FC"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Redgate Hoops",
+"Milltown Ballers",
+"Eastvale Jumpers"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Storm Bay Cricket Club",
+"Kingsmarsh Cricket Club",
+"Lowfield Cricket Club"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Sunhill Chargers",
+"Brightmoor Bolts",
+"Oakcrest Sparks"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Golden Valley Rugby",
+"Blackford Rugby",
+"Wrenfield Rugby"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Volley Heights",
+"Net Peak",
+"Spike Point"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Iron Meadows Handball",
+"Rustgate Handball",
+"Stonewell Handball"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Lacrosse Bayou",
+"Marshpoint Sticks",
+"Canebrake Riders"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Northgate Badminton",
+"Shuttlewood Badminton",
+"Featherfield Badminton"
+]
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": [
+"River Valley Raiders",
+"Cedar Creek Cyclones",
+"Maplewood Mavericks"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Pine Ridge Pioneers",
+"Cedar Hollow Hawks",
+"Summit Trail Eagles"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Lakeview Lancers",
+"Ridgeview Rangers",
+"Valley Forge Vipers"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Highland Hills Hounds",
+"Crestline Crabs",
+"Foothill Falcons"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Dawnlight Devils",
+"Evening Star Eagles",
+"Twilight Tornados"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Sunset Spires",
+"Moonrise Mules",
+"Starlight Strikers"
+]
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": [
+"Thunderfall Thunder",
+"Silver Ridge Stags",
+"Crimson Canyon Claws"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Maplefield United",
+"Copperdown City",
+"Ferndale Athletic"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Willowbrook Hockey",
+"Stonepark Rangers",
+"Larchway Comets"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Bluehaven Basketball",
+"Oakfield Kings",
+"Milbrook Hoops"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Silvermead Cricket",
+"Brackley Wanderers",
+"Hollytree Eleven"
+]
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": [
+"Fairhaven Netball",
+"Rosehill Sparks",
+"Cranmore Vixens"
+]
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": [
+"Silvergate Falcons",
+"Riverbend Rangers",
+"Cedarfield Cyclones"
+]
+}
+]
+},
+"WEB_FILL": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "This page is reviewed on a regular schedule to keep the details accurate."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Information shown here comes from public records and trusted partner sources."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Anyone who spots an error can send a note through the contact form."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "The site is run by a small team that focuses on clear and simple pages."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "You are welcome to share this page with others who may find it useful."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "A print friendly view is offered for readers who prefer paper copies."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Links to related pages appear at the bottom of most sections."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Data on this page is refreshed whenever new figures become available."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Corrections are applied quickly once they have been checked by the editors."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Background information about this site can be found on the about page."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Readers can report a problem with any page using the feedback link."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Keeping things current is a priority for the people who maintain this site."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Sources for the figures shown here are listed in the notes below."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Sharing options let you send a link to this page by email or message."
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "This page is reviewed regularly to keep the details current."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The information shown here comes from a mix of public records and user reports."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "If you spot an error, use the contact link at the bottom of the page."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The site was built as a simple reference for everyday questions."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "You can share this page using the link in the sidebar."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "A printable version is available through the print option in your browser menu."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Related pages on similar topics are listed at the end of this article."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Updates are usually applied within a few days of a change being confirmed."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Data on this page is collected from openly available sources and checked for consistency."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "To report a mistake, describe the problem and include the page address in your message."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The site runs on its own servers and does not require an account to read."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Content may be copied for personal use as long as the source is mentioned."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Sections that change often are marked with a note at the top of the page."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Some entries rely on figures provided by external contributors and may lag behind."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Feedback about unclear wording is always welcome and helps improve the text."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Archived versions of this page can be requested by email if needed."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The search box at the top can help you find other pages on this site."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Cross references to other topics appear as plain links within the text."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Corrections sent by readers are checked before any change is published."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "The layout is kept simple so the page loads quickly on older devices."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Notes at the bottom explain where each figure in the text comes from."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "This page is refreshed regularly to reflect the most recent information available."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "All data shown here is compiled from publicly accessible sources and may be updated periodically."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "If you notice an error, please use the contact form to alert the editorial team."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "The content is maintained by volunteers who follow a standard verification process."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "You can share this page with others using the standard share options in your browser."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Printing this page is possible via the browser print function, preserving the layout."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Related topics can be found by following the links at the bottom of the article."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Feedback is welcomed and helps improve the accuracy of the information presented."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Please note that the data may have a slight delay before recent changes appear here."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "The page structure follows a consistent template used across the entire site."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "User contributions are reviewed before being incorporated into the public version."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "For privacy concerns, see the dedicated privacy policy linked in the footer."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "The information is provided for general reference and not intended as professional advice."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "You may bookmark this page for quick access to future updates and revisions."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "The source files are archived and can be accessed through the download link below."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "All images on this page are licensed for free use under a public domain dedication."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "The site supports multiple languages, with translations updated by community members."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "To report broken links, use the report button located at the end of each section."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Content licensing permits sharing and adaptation with appropriate attribution."
+}
+]
+},
+"WEB_OLD.hours": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Past closing time for the {x} branch in {a} on {y}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Historical closing time of the {x} branch in {a} from {y}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Old record of closing hour for {x} in {a} of {y}"
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Archived hours for the {x} branch in {a} from {y}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Previous operating times at the {x} in {a} of {y}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Historical schedule for the {x} branch in {a} from {y}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Old service hours at the {x} in {a} of {y}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Earlier opening and closing for the {x} branch in {a} from {y}"
+}
+]
+},
+"WEB_OLD.population": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Archived population of {x}, {a} in {y}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Historical count for {x} in {a} from {y}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Past figures: {x}, {a} population in {y}"
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "Archive census data for {x} in {a} {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Previous population count of {x} located in {a} dated {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Old demographic report for {x} ({a}) from {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Historical residents number in {x} within {a} as of {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Past town statistics: {x} in {a} year {y}"
+}
+]
+},
+"WEB_OLD.price": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Archived price of the {x} at {a} in {y}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "What the {x} cost at {a}: earlier {y} figures"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Historical {a} listing for the {x} from {y}"
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "Archive report on {x} at {a} from {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Historical data: {x} priced by {a} in {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Past listing shows {x} from {a} during {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Old price sheet includes {x} sold by {a} in {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Previous records list {x} from {a} dated {y}"
+}
+]
+},
+"WEB_OLD.score": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Archived final score: {x} versus {a} in {y}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Old match result for {x} against {a} from {y}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Historical record of {x} and {a} final score in {y}"
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "Archive {x} versus {a} final score {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Historical {x} against {a} match outcome {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Previous {x} facing {a} recorded result {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Old {x} versus {a} scoreboard from {y}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Past {x} meets {a} final tally {y}"
+}
+]
+},
+"WEB_OLD.weather": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Archived highest temperature for {x} in {a} on {y}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Past peak temperature in {x}, {a}, recorded {y}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Historical maximum heat for {x} in {a} from {y}"
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Archived high temperature in {x} of {a} on {y}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Previous record for {x} in {a} from {y}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Old temperature peak in {x} of {a} as of {y}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Old temperature high for {x} in {a} from {y}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Earlier heat record in {x}, {a} of {y}"
+}
+]
+},
+"WEB_Q.hours": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Until what time is the {x} branch in {a} open today?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Could you tell me what time {x} in {a} closes today, please?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "How late is the {x} branch in {a} open right now?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I need to know the closing time today for {x} in {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Quick one: when does {x} in {a} shut today?"
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "When does the {x} branch in {a} close today?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Can you tell me the closing time for {x} in {a} for today?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "What's the latest hour the {x} branch in {a} is open right now?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "I need to know until what time {x} in {a} is open today."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Please check the closing time of the {x} branch in {a} for today?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "How late is the {x} in {a} staying open today?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Do you know the current closing time for the {x} branch in {a}?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Is the {x} in {a} still open right now, and if so, until what time?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "What time does the {x} branch in {a} close today, exactly?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Could you check how long the {x} in {a} is open for today?"
+}
+]
+},
+"WEB_Q.population": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "How many people live in {x} in {a} right now?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Please tell me the current population of {x} in {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "What is the latest population figure for {x} in {a}?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I need the number of residents in {x}, {a}, as of today."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Could you look up how many people are living in {x} in {a} at the moment?"
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "What is the current number of people residing in {x}, {a}?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Tell me how many people are currently living in {x} in {a}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "How many people are there in {x} in {a} at this moment?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Can you find out the present number of people in {x} located in {a}?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "What's the current number of residents in {x} within {a}?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "I'd like to know how many people are in {x}, {a} right now."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "What's the population count for {x} located in {a} as of today?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Could you fetch the present resident total for {x} in {a}?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Please provide the latest figure of inhabitants in {x}, {a}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "What's the population of {x} in {a} today then?"
+}
+]
+},
+"WEB_Q.price": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Can you tell me today's price for the {x} at {a}?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "How much is the {x} at {a} at the moment?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I need the current price of the {x} from {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Tell me what {a} is charging for the {x} today."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "What is {a} asking for the {x} right now?"
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "What's the {x} going for at {a} right now?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Could you check what {a} charges for the {x} at the moment?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I need today's price for the {x} from {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Tell me what the {x} costs at {a} currently."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "How much is the {x} at {a} just now?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Find me the latest price of the {x} at {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I'm wondering what the {x} goes for at {a} these days."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "What does the {x} cost at {a} right now?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Can you tell me the price of the {x} at {a} today?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "How much is the {x} at {a} currently?"
+}
+]
+},
+"WEB_Q.score": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "What is the score right now in the latest {x} versus {a} match?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Could you tell me the current score of the most recent {x} and {a} game, please?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Tell me the final score of the latest {x} against {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I need the score as it stands today from the newest {x} versus {a} fixture."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Has the latest {x} and {a} match finished, and what is the score now?"
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "What's the current score of the latest match between {x} and {a}?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Tell me the final result of the most recent game {x} played against {a} now."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Give me the latest final score for {x} versus {a} as of today."
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Can you let me know the present final tally of the match {x} vs {a}?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "What's the final outcome of the current {x} and {a} clash?"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Please provide the latest completed score between {x} and {a}."
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Has the match between {x} and {a} finished yet, and what was the final score?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "What's the result of the most recent game {x} played against {a} today?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Did {x} beat {a} in their last match, and what was the final score?"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Can you check the outcome of the latest fixture between {x} and {a}?"
+}
+]
+},
+"WEB_Q.weather": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "What is the highest temperature in {x}, {a} today?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Tell me the top temperature for {x} in {a} right now."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "How hot is it getting in {x}, {a} at the moment?"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "I need today's maximum temperature for {x}, {a}."
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Could you give me the current high for {x} in {a}?"
+}
+],
+"train": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "What's the highest temperature in {x}, {a} right now?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Could you tell me today's top temperature in {x} over in {a}?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "How hot does it get in {x}, {a} today? I need the current high."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Tell me the current high for {x} in {a}, please."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I need to know the peak temperature today in {x}, {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "What is the highest reading at the moment in {x}, {a}?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Check the latest high temperature for {x}, {a}."
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "What's today's high looking like in {x}, {a}?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "Can you check the maximum temperature in {x}, {a} for me today?"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "I want to know how warm it is getting in {x}, {a} today, the highest it reaches."
+}
+]
+},
+"WEB_QUERY.hours": {
+"all": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "opening time {x} in {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "when does {x} branch {a} close"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "today hours for {x} in {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "what time is {x} open {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "closing time {x} {a} today"
+}
+]
+},
+"WEB_QUERY.population": {
+"all": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "what number of people live in the town {x} in {a} now"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "population count for town {x} located in {a}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "how many people reside in {x} of {a} currently"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "current population of {x} in {a} area"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "people living in {x} {a} at this time"
+}
+]
+},
+"WEB_QUERY.price": {
+"all": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "price of the {x} at {a} today"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "how much does the {x} cost at {a}"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "current {a} price for the {x}"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "the {x} {a} latest cost"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "buy the {x} from {a} price check"
+}
+]
+},
+"WEB_QUERY.score": {
+"all": [
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "{x} vs {a} latest result final score"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "{x} {a} most recent match score"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "final score {x} {a} last game"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "what was the score {x} {a} last match"
+},
+{
+"m": "zai-org/GLM-5.3-Flash",
+"t": "{a} {x} latest match result"
+}
+]
+},
+"WEB_QUERY.weather": {
+"all": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "today peak temp {x} {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "daily top temperature {x} {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "today maximum temperature {x} {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "weather today heat {x} {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "latest temperature reading {x} {a}"
+}
+]
+},
+"WEB_SITE": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "plainschedule"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "farmreport"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "clockpost"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "harborline"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "townweather"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "fishcount"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "breadboard"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "roadpulse"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "valleybus"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "cloudcheck"
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "flickernews"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "quickflick"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "dailypulse"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "hourlydash"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "timetab"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "pricepeak"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "weatherly"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "cityhour"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "localgauge"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "neighbordesk"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "trackfix"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "scoreflow"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "weekview"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "sunrisehub"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "citytrack"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "townpulse"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "buslinehub"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "weathergrid"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "marketlist"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "sportscorez"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "openhoursy"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "localtimetable"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "eventbrief"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "priceguide"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "dailyforecast"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "cityschedule"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "trafficwatch"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "communitynews"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "railinfo"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "parkdetails"
+}
+]
+},
+"WEB_TITLE.hours": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Current closing time today for the {x} branch in {a}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "{x} in {a}: latest opening hours right now"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Live today: until when is {x} in {a} open"
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "Live opening time for {x} in {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Now the {x} branch in {a} hours"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Latest schedule: {x} branch {a} today"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Current closing time of {x} in {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Today {x} branch {a} open until"
+}
+]
+},
+"WEB_TITLE.population": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Latest count of people living in {x} in {a} today"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Current number of residents now in {x}, {a}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "How many live in {x} of {a} at present"
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Current population of town {x} in {a} today"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Live count of residents in {x} of {a} now"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Latest number of people in {x} located in {a}"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Current figure for {x} in {a} residents today"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Live population of {x} in {a} at present"
+}
+]
+},
+"WEB_TITLE.price": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Today's price for the {x} at {a}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Current {a} cost of the {x}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "What the {x} costs at {a} now"
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "Live price update for the {x} at {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Now see the {x} cost from {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Latest {x} pricing details at {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Today's quick check: the {x} at {a}"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Current rates for the {x} sold by {a}"
+}
+]
+},
+"WEB_TITLE.score": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Latest score: {x} vs {a} today"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Today's final score for {x} against {a}"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Current result of the {x} vs {a} match"
+}
+],
+"train": [
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Current score for {x} vs {a} match today"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Live update on {x} and {a} final score now"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Latest result from {x} versus {a} game today"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Current match score between {x} and {a} now"
+},
+{
+"m": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+"t": "Final score of {x} vs {a} match latest"
+}
+]
+},
+"WEB_TITLE.weather": {
+"eval": [
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Today's highest temperature in {x}, {a} - current reading"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Current high for {x} in {a}: latest figure"
+},
+{
+"m": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"t": "Live maximum temperature now for {x}, {a}"
+}
+],
+"train": [
+{
+"m": "openai/gpt-oss-120b",
+"t": "Today's highest temperature in {x} {a} live update"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Current heat reading for {x} {a} now"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Latest temperature report for {x} {a} today"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Live temperature watch: {x} {a} latest reading"
+},
+{
+"m": "openai/gpt-oss-120b",
+"t": "Now showing {x} {a} current highest temperature"
+}
+]
+}
+},
+"meta": {
+"log": "llm_logs/v14-gen.jsonl",
+"note": "train parts: gpt-oss-120b, Qwen3-30B-A3B, GLM-5.3-Flash; held-out parts: DeepSeek-V4.1-Flash",
+"tool": "tools/gen09.py",
+"written_by": {
+"Qwen/Qwen3-30B-A3B-Instruct-2507": 180,
+"deepseek-ai/DeepSeek-V4.1-Flash-1017": 207,
+"openai/gpt-oss-120b": 138,
+"zai-org/GLM-5.3-Flash": 172
+}
+}
+}

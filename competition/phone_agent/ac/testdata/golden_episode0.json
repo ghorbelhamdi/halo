@@ -1,0 +1,112 @@
+{
+ "note": "Excerpt of AndroidControl episode 0 (Apache-2.0, google-research/android_control) as converted by ac/. Regenerate with: python -m ac.convert --input ac_data/sample60.tfrecord.gz --split train --out out/ac_sample",
+ "episode_id": 0,
+ "goal": "Open the Zoho Meet app , view the scheduled meetings .",
+ "messages": [
+  {
+   "role": "user",
+   "content": "Open the Zoho Meet app , view the scheduled meetings ."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_1",
+     "type": "function",
+     "function": {
+      "name": "phone_open_app",
+      "arguments": "{\"app\": \"Zoho Meeting\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1",
+   "content": "Opened Zoho Meeting (com.zoho.meeting). Call read_screen to see it."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_2",
+     "type": "function",
+     "function": {
+      "name": "phone_read_screen",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2",
+   "content": "Screen 1080x2400 px\n\n## System window [com.android.systemui]\n[0] TextView \"8:41\" desc=\"8:41 AM\" @187,68\n[1] FrameLayout desc=\"Wifi three bars.\" @947,68\n[2] LinearLayout desc=\"Battery charging, 100 percent.\" @996,68\n\n## App window [com.zoho.meeting] \"Zoho Meeting\" (active)\n[3] TextView \"Welcome\" @303,206\n[4] TextView \"Cerebra Research\" @401,260\n[5] ImageView @878,226 {click}\n[6] ImageView @993,226 {click}\n[7] LinearLayout desc=\"Upcoming\" @180,390 {selected}\n  [8] TextView \"UPCOMING\" @180,390 {selected}\n[9] LinearLayout desc=\"Past\" @540,390 {click}\n  [10] TextView \"PAST\" @540,390\n[11] LinearLayout desc=\"Recordings\" @900,390 {click}\n  [12] TextView \"RECORDINGS\" @899,390\n[13] ViewPager @540,1327 {scroll}\n  [14] TextView \"No Upcoming Meetings Tap '+' to schedule a meeting.\" @540,1346\n[15] Button \"JOIN A MEETING\" @360,2263 {click}\n[16] Button \"MEET NOW\" @723,2263 {click}\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_3",
+     "type": "function",
+     "function": {
+      "name": "phone_tap",
+      "arguments": "{\"element\": 9}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3",
+   "content": "Tapped (540, 390). Call read_screen to see the result."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_4",
+     "type": "function",
+     "function": {
+      "name": "phone_read_screen",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4",
+   "content": "Screen 1080x2400 px\n\n## System window [com.android.systemui]\n[0] TextView \"8:42\" desc=\"8:42 AM\" @187,68\n[1] FrameLayout desc=\"Wifi three bars.\" @947,68\n[2] LinearLayout desc=\"Battery charging, 100 percent.\" @996,68\n\n## App window [com.zoho.meeting] \"Zoho Meeting\" (active)\n[3] TextView \"Welcome\" @303,206\n[4] TextView \"Cerebra Research\" @401,260\n[5] ImageView @878,226 {click}\n[6] ImageView @993,226 {click}\n[7] LinearLayout desc=\"Upcoming\" @180,390 {click}\n  [8] TextView \"UPCOMING\" @180,390\n[9] LinearLayout desc=\"Past\" @540,390 {selected}\n  [10] TextView \"PAST\" @540,390 {selected}\n[11] LinearLayout desc=\"Recordings\" @900,390 {click}\n  [12] TextView \"RECORDINGS\" @899,390\n[13] ViewPager @540,1327 {scroll}\n  [14] ViewGroup @540,599 {click}\n    [15] TextView \"Fundoo friday\" @169,554\n    [16] TextView \"Jul 22, 2023 01:30 PM\" @224,634\n    [17] ImageView @1019,599 {click}\n[18] Button \"JOIN A MEETING\" @360,2263 {click}\n[19] Button \"MEET NOW\" @723,2263 {click}\n"
+  },
+  {
+   "role": "assistant",
+   "content": "<<NEEDS_FINAL_REPORT>>"
+  }
+ ],
+ "needs": [
+  {
+   "mark": "needs_reason",
+   "message": 2,
+   "step": 0,
+   "instruction": "Open the Zoho Meet app"
+  },
+  {
+   "mark": "needs_reason",
+   "message": 6,
+   "step": 2,
+   "instruction": "Go to the Past section",
+   "label": "Past",
+   "identified_by": "own",
+   "named": true
+  },
+  {
+   "mark": "needs_final_report",
+   "message": 10
+  }
+ ]
+}

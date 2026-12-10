@@ -1,0 +1,25 @@
+{
+ "note": "TEST ONLY: never use as training data. Coding requests that should be answered in text.",
+ "questions": [
+  "Write for me a python hello world script.",
+  "Write a Python function that checks if a number is prime.",
+  "Give me a bash command to find all .txt files in a folder.",
+  "How do I reverse a list in Python?",
+  "Write a SQL query that counts users by country.",
+  "What does this do: print(sum(range(10)))?",
+  "Write a JavaScript function that returns the largest number in an array.",
+  "Fix this code: for i in range(10) print(i)",
+  "Write a regex that matches an email address.",
+  "How do I read a file line by line in Python?",
+  "Write a short HTML page with a red button.",
+  "What's the difference between a list and a tuple in Python?",
+  "Write a Python script that prints the numbers 1 to 100, but Fizz for multiples of 3 and Buzz for multiples of 5.",
+  "How do I make a git commit with a message?",
+  "Write a C program that prints hello.",
+  "Explain what a for loop is, with a small example.",
+  "Write a Python one-liner to count the words in a string.",
+  "Convert this to Python 3: print 'hi'",
+  "Write a function in Kotlin that adds two numbers.",
+  "How do I install a Python package with pip?"
+ ]
+}
