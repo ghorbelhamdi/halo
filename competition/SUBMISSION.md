@@ -14,6 +14,7 @@ update this file in the same commit as the manifest, and state no number here th
 - Branch of the public fork that holds the final code: work
 - Write-up: https://ghorbelhamdi-gemma-4-e2b-buddy.static.hf.space/index.html
 - Replay of test episodes, step by step: https://ghorbelhamdi-gemma-4-e2b-buddy.static.hf.space/replay/index.html
+- Post on X: https://x.com/hamdighorb38628/status/2131549806145503479
 
 ## What changed and why
 
